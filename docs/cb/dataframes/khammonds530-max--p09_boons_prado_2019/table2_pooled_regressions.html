@@ -1,0 +1,1096 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Dataframe: khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions - Table 2 pooled regression statistics &#8212; p09_boons_prado_2019</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=1e83680c" />
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="../../../_static/documentation_options.js?v=b9472d72"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'cb/dataframes/khammonds530-max--p09_boons_prado_2019/table2_pooled_regressions';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="../../../_static/chartbook-freshness.js?v=8268199e"></script>
+    <link rel="icon" href="../../../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link rel="next" title="Dataframe: khammonds530-max/p09_boons_prado_2019:table4_statistics - Table 4 maturity statistics" href="table4_statistics.html" />
+    <link rel="prev" title="Dataframe: khammonds530-max/p09_boons_prado_2019:table1_statistics - Table 1 portfolio statistics" href="table1_statistics.html" /> 
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+     
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../_static/logo.png" class="logo__image only-light" alt="p09_boons_prado_2019 - Home"/>
+    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="p09_boons_prado_2019 - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../../../index.html">
+                    p09_boons_prado_2019
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Project Notes</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../project_overview.html">Project overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../data_pull_methodology.html">Data — WRDS Datastream and Databento commodity futures</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../table1_figure1_methodology.html">Table 1 and Figure 1 — Portfolio sorts and extended performance</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../table2_table9_methodology.html">Tables 2 and 9 — Pooled regressions and factor spanning tests</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../table4_table5_methodology.html">Tables 4 and 5 — Curve maturity and spot/roll decomposition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../extension_methodology.html">Basis-Momentum Monitor: the extension</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Notebooks 📖</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/khammonds530-max--p09_boons_prado_2019/table4_table5_tour.html">Tables 4 and 5: maturity and spot/roll analysis</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Pipeline Charts 📈</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../charts.html">Chart List</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Pipeline Dataframes 📊</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="commodity_overview.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:commodity_overview</span></code> - Commodity data coverage summary</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="databento_matched_returns.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:databento_matched_returns</span></code> - Matched first-nearby returns by data provider</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="databento_validation.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:databento_validation</span></code> - Datastream–Databento reconciliation</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="extension_case_study_contributions.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions</span></code> - Basis-Momentum Monitor: who caused the worst drawdown</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="extension_costs_net_returns.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns</span></code> - Basis-Momentum Monitor: returns after trading costs</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="extension_monitor_long_short.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:extension_monitor_long_short</span></code> - Monthly basis-momentum monitor returns</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="extension_monitor_rolling.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling</span></code> - Rolling monitor statistics</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="extension_monitor_tracking.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking</span></code> - Basis-Momentum Monitor: positions and tracking</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="extension_robustness_exclusions.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions</span></code> - Basis-Momentum Monitor: robustness to dropping commodities</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="futures_coverage_data.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:futures_coverage_data</span></code> - Monthly commodity signal coverage</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table1_monthly_returns.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table1_monthly_returns</span></code> - Monthly Commodity Portfolio Returns</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table1_statistics.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table1_statistics</span></code> - Table 1 portfolio statistics</a></li>
+
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions</span></code> - Table 2 pooled regression statistics</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table4_statistics.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table4_statistics</span></code> - Table 4 maturity statistics</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table5_statistics.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table5_statistics</span></code> - Table 5 spot and roll statistics</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table9_factor_returns.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table9_factor_returns</span></code> - Monthly commodity factor returns</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table9_spanning_statistics.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics</span></code> - Table 9 spanning regressions</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="update_statistics.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:update_statistics</span></code> - Extended sample portfolio statistics</a></li>
+
+</ul>
+
+    </div>
+</nav></div>
+        <div class="sidebar-primary-item">
+<div class="ablog-sidebar-item ablog__tagcloud">
+  <link
+    rel="stylesheet"
+    href="../../../_static/ablog/tagcloud.css"
+    type="text/css"
+  />
+  <h3><a href="../../charts/index/tag.html">Tags</a></h3>
+  <ul class="ablog-cloud">
+     
+    <li class="ablog-cloud ablog-cloud-5">
+      <a href="../../charts/index/tag/databento-glbxmdp3.html">Databento GLBX.MDP3</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/extension-portfolio-construction-wrds-datastream-and-databento.html">Extension portfolio construction; WRDS Datastream and Databento</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/shared-futures-signals-dataset-wrds-datastream-and-databento.html">Shared futures signals dataset; WRDS Datastream and Databento</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-5">
+      <a href="../../charts/index/tag/wrds-datastream-tr_ds_fut.html">WRDS Datastream tr_ds_fut</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/wrds-datastream-tr_ds_fut-databento-glbxmdp3-shared-return-construction.html">WRDS Datastream tr_ds_fut; Databento GLBX.MDP3; shared return construction</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/wrds-datastream-tr_ds_fut-table-1-memberships-and-next-month-nearby-returns.html">WRDS Datastream tr_ds_fut; Table 1 memberships and next-month nearby returns</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/wrds-datastream-tr_ds_fut-table-1-memberships-and-the-shared-panels-contract-codes.html">WRDS Datastream tr_ds_fut; Table 1 memberships and the shared panel's contract codes</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/wrds-datastream-tr_ds_fut-table-1-sorts-open-interest-from-the-clean-per-commodity-files.html">WRDS Datastream tr_ds_fut; Table 1 sorts; open interest from the clean per-commodity files</a>
+    </li>
+     
+  </ul>
+</div>
+</div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../../../_sources/cb/dataframes/khammonds530-max--p09_boons_prado_2019/table2_pooled_regressions.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Dataframe: khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions - Table 2 pooled regression statistics</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions</span></code> - Table 2 pooled regression statistics</a></li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#tables-2-and-9-pooled-regressions-and-factor-spanning-tests">Tables 2 and 9 — Pooled regressions and factor spanning tests</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#run-from-a-clean-clone">Run from a clean clone</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-it-builds-on-the-existing-pipeline">How it builds on the existing pipeline</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#table-2-method">Table 2 method</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#table-9-method">Table 9 method</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#results-versus-the-paper-generated-in-results-md">Results versus the paper (generated in <code class="docutils literal notranslate"><span class="pre">results.md</span></code>)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#basis-and-spreading-returns">Basis and spreading returns</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validation-against-table-5-replication-cross-checks-csv">Validation against Table 5 (<code class="docutils literal notranslate"><span class="pre">replication/cross_checks.csv</span></code>)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#roll-rule-and-robustness">Roll rule and robustness</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#outputs">Outputs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tests">Tests</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-glimpse">DataFrame Glimpse</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#provenance">Provenance</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-manifest">Dataframe Manifest</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pipeline-manifest">Pipeline Manifest</a></li>
+</ul>
+</li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                   <section class="tex2jax_ignore mathjax_ignore" id="dataframe-khammonds530-max-p09-boons-prado-2019-table2-pooled-regressions-table-2-pooled-regression-statistics">
+<h1>Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions</span></code> - Table 2 pooled regression statistics<a class="headerlink" href="#dataframe-khammonds530-max-p09-boons-prado-2019-table2-pooled-regressions-table-2-pooled-regression-statistics" title="Link to this heading">#</a></h1>
+<p class="cb-freshness">Data updated <time class="cb-relative-time" datetime="2026-12-06T20:27:16+00:00" title="2026-12-06 20:27 UTC">2026-12-06</time></p></section>
+<section class="tex2jax_ignore mathjax_ignore" id="tables-2-and-9-pooled-regressions-and-factor-spanning-tests">
+<h1>Tables 2 and 9 — Pooled regressions and factor spanning tests<a class="headerlink" href="#tables-2-and-9-pooled-regressions-and-factor-spanning-tests" title="Link to this heading">#</a></h1>
+<p>Course <strong>Table 2</strong> is the pooled-regression table
+(JF Table II; Table 3 in the 2017 manuscript). Course <strong>Table 9</strong> is
+<em>Basis-momentum factors versus benchmark commodity factors</em> in the
+<a class="reference external" href="https://conference.nber.org/confer/2016/CEMf16/Boons_Prado.pdf">2017 author manuscript</a>,
+which is Table III in the published JF version. The manuscript’s Table 9 reports
+post-1986 alphas, which are the comparable targets for our 1986+ sample.</p>
+<section id="run-from-a-clean-clone">
+<h2>Run from a clean clone<a class="headerlink" href="#run-from-a-clean-clone" title="Link to this heading">#</a></h2>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt
+doit<span class="w"> </span>table2<span class="w"> </span>table9<span class="w">        </span><span class="c1"># runs the futures pull and cleaning first if needed</span>
+python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>-q<span class="w"> </span>src/test_table2.py<span class="w"> </span>src/test_table9.py
+</pre></div>
+</div>
+<p>WRDS access is required only for the first data pull (see
+<a class="reference internal" href="#data_pull_methodology.md"><span class="xref myst">data methods</span></a>).</p>
+</section>
+<section id="how-it-builds-on-the-existing-pipeline">
+<h2>How it builds on the existing pipeline<a class="headerlink" href="#how-it-builds-on-the-existing-pipeline" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Step</p></th>
+<th class="head"><p>Code reused</p></th>
+<th class="head"><p>Added here</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>WRDS records</p></td>
+<td><p>the shared clean Datastream futures (<code class="docutils literal notranslate"><span class="pre">_data/futures/clean</span></code>)</p></td>
+<td><p>nothing; no second download</p></td>
+</tr>
+<tr class="row-odd"><td><p>Month-end panel and same-contract returns</p></td>
+<td><p>the shared <code class="docutils literal notranslate"><span class="pre">build_futures_panel</span></code>, <code class="docutils literal notranslate"><span class="pre">build_monthly_returns</span></code></p></td>
+<td><p>nonpositive-price guard (same as Tables 4/5)</p></td>
+</tr>
+<tr class="row-even"><td><p>Basis, momentum, basis-momentum</p></td>
+<td><p>the shared signals file (<code class="docutils literal notranslate"><span class="pre">build_futures_signals.py</span></code>), read by every exhibit</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">M^T2</span></code>, <code class="docutils literal notranslate"><span class="pre">B^T2</span></code>, <code class="docutils literal notranslate"><span class="pre">Curv</span></code>, <code class="docutils literal notranslate"><span class="pre">dSlope</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>High4/Mid/Low4 portfolios</p></td>
+<td><p>the shared <code class="docutils literal notranslate"><span class="pre">sort_members</span></code>, <code class="docutils literal notranslate"><span class="pre">portfolio_mean</span></code></p></td>
+<td><p>the seven benchmark factors</p></td>
+</tr>
+<tr class="row-even"><td><p>Sample window</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">analysis_config.SAMPLE_START/END</span></code> (1986-01 to 2014-02 holding months)</p></td>
+<td><p>nothing</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">table2.py</span></code> adds three things on top of the shared signals:</p>
+<ul class="simple">
+<li><p><strong>Second-nearby momentum:</strong> <code class="docutils literal notranslate"><span class="pre">M^T2</span> <span class="pre">=</span> <span class="pre">M</span> <span class="pre">-</span> <span class="pre">BM</span></code>. This is exact because the shared
+momentum and basis-momentum use the same 12 consecutive realized months.</p></li>
+<li><p><strong>Second slope:</strong> <code class="docutils literal notranslate"><span class="pre">B^T2</span> <span class="pre">=</span> <span class="pre">F3/F2</span> <span class="pre">-</span> <span class="pre">1</span></code>.</p></li>
+<li><p><strong>Curvature and change in slope</strong> (Equations 6–7):
+<code class="docutils literal notranslate"><span class="pre">Curv_t</span> <span class="pre">=</span> <span class="pre">sum_{s=t-11}^{t-1}</span> <span class="pre">(B^T2_s</span> <span class="pre">-</span> <span class="pre">B_s)</span></code> and <code class="docutils literal notranslate"><span class="pre">dSlope_t</span> <span class="pre">=</span> <span class="pre">B^T2_{t-12}</span> <span class="pre">-</span> <span class="pre">B_t</span></code>.
+Both are computed on a full monthly calendar, so missing months are never bridged.</p></li>
+</ul>
+</section>
+<section id="table-2-method">
+<h2>Table 2 method<a class="headerlink" href="#table-2-method" title="Link to this heading">#</a></h2>
+<p>Equation (5) is estimated by OLS with explicit month and commodity dummies.
+Returns are in percent per month and characteristics are in decimals, which
+puts the coefficients on the paper’s scale. The reported R² is therefore the
+LSDV R² that the paper reports. Standard errors are clustered by month, as in
+the paper’s footnote 10.</p>
+<ul class="simple">
+<li><p><strong>Panels A–B:</strong> models (1)–(7) for nearby (R1) and spreading (R1 − R2) returns.</p></li>
+<li><p><strong>Panel C:</strong> the first- vs second-nearby momentum split, and the curvature vs
+change-in-slope split, both with both fixed effects.</p></li>
+<li><p><strong>Restriction test:</strong> a clustered Wald test of <code class="docutils literal notranslate"><span class="pre">lambda_M</span> <span class="pre">=</span> <span class="pre">-lambda_M^T2</span></code>,
+written to <code class="docutils literal notranslate"><span class="pre">table2_restriction_test.csv</span></code>.</p></li>
+</ul>
+</section>
+<section id="table-9-method">
+<h2>Table 9 method<a class="headerlink" href="#table-9-method" title="Link to this heading">#</a></h2>
+<p>The factors are monthly equal-weighted portfolios, labelled by holding month:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Factor</p></th>
+<th class="head"><p>Definition</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">bm_nb</span></code>, <code class="docutils literal notranslate"><span class="pre">bm_spr</span></code></p></td>
+<td><p>basis-momentum High4 − Low4, nearby and spreading returns</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">basis_nb</span></code></p></td>
+<td><p>basis High4 − Low4, nearby returns</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">basis_spr_high4</span></code>, <code class="docutils literal notranslate"><span class="pre">basis_spr_low4</span></code></p></td>
+<td><p>spreading returns of the basis High4 and Low4 portfolios</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">mom_nb</span></code></p></td>
+<td><p>momentum High4 − Low4, nearby returns</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">avg_nb</span></code></p></td>
+<td><p>equal-weighted nearby return of every commodity with an observable return</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Sorts use a common universe in which all three signals are available, and
+require at least eight commodities. A portfolio-month is missing if any
+preselected member’s return is missing; there is no reweighting after
+outcomes are observed.</p>
+<ul class="simple">
+<li><p><strong>Panel A:</strong> annualized mean and standard deviation (%), skewness, raw
+kurtosis, AR(1) and correlations.</p></li>
+<li><p><strong>Panel B:</strong> regressions of <code class="docutils literal notranslate"><span class="pre">bm_nb</span></code> and <code class="docutils literal notranslate"><span class="pre">bm_spr</span></code> on the Szymanowska et al.
+(2014) model (<code class="docutils literal notranslate"><span class="pre">basis_nb</span></code>, <code class="docutils literal notranslate"><span class="pre">basis_spr_high4</span></code>, <code class="docutils literal notranslate"><span class="pre">basis_spr_low4</span></code>) and on the
+Bakshi, Gao and Rossi (2017) model (<code class="docutils literal notranslate"><span class="pre">basis_nb</span></code>, <code class="docutils literal notranslate"><span class="pre">avg_nb</span></code>, <code class="docutils literal notranslate"><span class="pre">mom_nb</span></code>).
+Alphas are annualized (×1200). t statistics are Newey-West with 1 lag.</p></li>
+<li><p><strong>Joint test that both alphas are zero:</strong> the classic GRS F, plus a HAC
+Wald χ²(2). The JF caption states its GRS inference is robust to
+conditional heteroskedasticity, and the Wald test is our robust analogue.</p></li>
+</ul>
+</section>
+<section id="results-versus-the-paper-generated-in-results-md">
+<h2>Results versus the paper (generated in <code class="docutils literal notranslate"><span class="pre">results.md</span></code>)<a class="headerlink" href="#results-versus-the-paper-generated-in-results-md" title="Link to this heading">#</a></h2>
+<p>The headline comparable numbers (post-1986) line up closely:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Statistic</p></th>
+<th class="head"><p>Paper post-1986</p></th>
+<th class="head"><p>This replication</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Table 2 (7) λ_BM, nearby</p></td>
+<td><p>8.22 (4.09)</p></td>
+<td><p>8.74 (4.16)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Table 2 (7) λ_BM, spreading</p></td>
+<td><p>2.75 (5.10)</p></td>
+<td><p>3.02 (5.39)</p></td>
+</tr>
+<tr class="row-even"><td><p>Table 9 BM nearby α, Szymanowska</p></td>
+<td><p>14.10 (3.72)</p></td>
+<td><p>14.72 (3.74)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Table 9 BM nearby α, BGR</p></td>
+<td><p>12.46 (3.65)</p></td>
+<td><p>13.83 (4.05)</p></td>
+</tr>
+<tr class="row-even"><td><p>Table 9 BM spreading α, Szymanowska</p></td>
+<td><p>4.50 (5.43)</p></td>
+<td><p>5.73 (6.46)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Table 9 BM spreading α, BGR</p></td>
+<td><p>4.61 (5.19)</p></td>
+<td><p>4.97 (5.70)</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>This table is written by hand for the reader. The authoritative values come
+from code, in <code class="docutils literal notranslate"><span class="pre">paper_comparison.csv</span></code> and <code class="docutils literal notranslate"><span class="pre">results.md</span></code>.</p>
+<p><strong>What matches the paper.</strong> The comparable column covers the same holding months
+(January 1986 to February 2014) and the same 21 “small sample” commodities used in
+the paper’s Tables II and III. The definitions of basis, momentum, basis-momentum
+and returns follow Equations (1) to (3). Where the windows coincide exactly,
+per-commodity returns reproduce the paper’s Table IA.I: Rough Rice volatility is
+27.74% against 27.68%.</p>
+<p><strong>Differences worth discussing:</strong></p>
+<ol class="arabic simple">
+<li><p><strong>Basis is not subsumed in our sample.</strong> In model (7) the nearby coefficient is
+12.22 (t 2.76), against the paper’s post-1986 3.64 (t 0.96), and the spreading
+coefficient 6.75 (t 3.40) against 1.86 (t 1.21). Basis-momentum itself
+matches (8.74 vs 8.22; 3.02 vs 2.75), and so does its subsumption of momentum.
+See <em>Basis and spreading returns</em> below.</p></li>
+<li><p><strong>Panel C restriction.</strong> <code class="docutils literal notranslate"><span class="pre">lambda_M</span> <span class="pre">=</span> <span class="pre">-lambda_M^T2</span></code> is not rejected for nearby
+returns. For spreading returns the coefficient sum is −0.34, close to the −0.36
+implied by the paper’s own estimates. The test rejects because that small sum
+is estimated precisely, not because of a sign or magnitude reversal.</p></li>
+<li><p><strong>Change in slope is weaker</strong> than in the paper’s full sample, and its
+spreading coefficient has the opposite sign. Curvature remains the dominant
+component of nearby predictability. The paper reports Panel C for 1960–2014
+only, and WRDS Datastream starts around 1977 (1973 for silver, cocoa and orange
+juice), so there is no like-for-like target.</p></li>
+<li><p><strong>R² convention.</strong> We report the unadjusted R², which includes the fixed
+effects. The paper’s values match our adjusted R²: 0.17 against 0.17 for
+nearby and 0.06 against 0.06 for spreading in model (7) post-1986.</p></li>
+<li><p><strong>Coverage.</strong> Gasoline is spliced from HU to RBOB from the January 2007
+contract, as the paper splices “HU/RB” (see the data methods page). Copper
+starts in 1988-07, the earliest COMEX copper on WRDS.</p></li>
+</ol>
+<p>The paper’s full-sample (1960–2014) numbers cannot be replicated from WRDS, so
+the post-1986 column is the target. No filters or tolerances were tuned to match
+the paper.</p>
+</section>
+<section id="basis-and-spreading-returns">
+<h2>Basis and spreading returns<a class="headerlink" href="#basis-and-spreading-returns" title="Link to this heading">#</a></h2>
+<p>The paper finds that basis-momentum is “the only robust predictor of spreading
+returns” and that basis adds nothing once basis-momentum is included. In our
+data basis predicts spreading returns on its own (model (5): 5.48, t 2.94,
+against the paper’s full-sample 0.26, t 0.24) and alongside basis-momentum
+(model (7): 6.75, t 3.40), and Table 1’s basis High4–Low4 spreading return is
+2.84% (t 3.11) against 0.27% (t 0.28). Basis-momentum’s own coefficient barely
+changes when basis is added (3.11 to 3.00), so in our data the two carry largely
+separate information: basis-momentum is distinct, but basis is not redundant.</p>
+<p><strong>Ruled out.</strong> Our code (it reproduces the paper’s basis <em>nearby</em> sort, −6.39 vs
+−6.07, and every basis-momentum spreading number); the sample period (we compare
+with the paper’s own 1986–2014 column); the energy roll rule (2.88 to 2.84); and
+Datastream data errors (from 2010 Datastream’s settlements equal the exchange’s,
+per the Databento validation, for exactly the commodities that drive the gap).</p>
+<p><strong>Where it comes from.</strong> <code class="docutils literal notranslate"><span class="pre">doit</span> <span class="pre">basis_diagnostic</span></code> reruns the Table 1 sorts without
+selected commodities (<code class="docutils literal notranslate"><span class="pre">_output/replication/basis_spreading_diagnostic.csv</span></code>). No
+single market explains the gap, but together five markets with strongly seasonal
+curves (lean hogs, lumber, oats, rough rice, wheat) do: without them the basis
+spreading return is 1.14% (t 1.62), no longer significant. The effect is also
+concentrated in 2000–2014. This is a diagnostic, not an alternative replication:
+every reported result uses all 21 commodities, and the exclusion moves the basis
+<em>nearby</em> return away from the paper (−8.89 vs −6.07), so no subset matches
+everything.</p>
+<p><strong>The literature disagrees on this point.</strong> The paper’s footnote 17 notes that
+Szymanowska et al. (2014) find the basis predicts spreading returns, and
+attributes it to their bi-monthly sampling; the paper also says its data are
+substantially identical to Szymanowska et al.’s for 1986–2010. Szymanowska et
+al. report basis-sorted term (spreading) premia of 1–3% a year; ours, sampled
+monthly like the paper’s, is 2.84%.</p>
+<p><strong>A likely mechanism, not yet tested.</strong> For seasonal commodities the first two
+contracts straddle a harvest or production season, so the basis swings with the
+season and then narrows predictably as the contracts approach delivery, which is
+a spreading return. The regressions’ commodity fixed effects remove each
+commodity’s average level but not its calendar-month pattern, so seasonal basis
+variation can still predict returns. Adding commodity-by-calendar-month fixed
+effects would test this. The paper’s CRB data may also record a different set of
+contract months for seasonal commodities than the exchange lists, which would
+change the measured second-nearby contract; we cannot test that without the CRB
+data.</p>
+</section>
+<section id="validation-against-table-5-replication-cross-checks-csv">
+<h2>Validation against Table 5 (<code class="docutils literal notranslate"><span class="pre">replication/cross_checks.csv</span></code>)<a class="headerlink" href="#validation-against-table-5-replication-cross-checks-csv" title="Link to this heading">#</a></h2>
+<p>Every exhibit reads the same signals file, so Tables 1, 2, 4, 5 and 9 sort on
+identical signals. The Table 9 factors and the Table 5 High4 − Low4 returns are
+built by separate code, and <code class="docutils literal notranslate"><span class="pre">cross_checks.csv</span></code> confirms they are identical in
+every month.</p>
+<p><strong>Signal fix.</strong> An earlier version of <code class="docutils literal notranslate"><span class="pre">calculate_basis_momentum</span></code> and
+<code class="docutils literal notranslate"><span class="pre">calculate_momentum</span></code> shifted realized returns by row rather than by calendar
+month. Where a contract’s row was missing, the 12-month window reached one month
+further back instead of leaving the signal missing. In the reported sample this
+affected one commodity-month (Rough Rice 1987-11, holding month 1987-12: its
+second-nearby row is missing in 1986-11); four pre-1986 commodity-months were also
+affected. The functions now compound on a full monthly calendar, as the Table
+4/5 code always did. The fix moved model (7) λ_BM nearby from 8.50 (t 4.06) to
+8.74 (t 4.16) and the Szymanowska nearby alpha from 14.84 (t 3.77) to 14.72
+(t 3.74); every tolerance pass or fail is unchanged.</p>
+<p>(Before the HU/RBOB splice, gasoline 2006-10 also differed, because the HU
+series ended there; the splice removed that case.)</p>
+</section>
+<section id="roll-rule-and-robustness">
+<h2>Roll rule and robustness<a class="headerlink" href="#roll-rule-and-robustness" title="Link to this heading">#</a></h2>
+<p>The paper rolls out of a contract “if the nth-nearby contract is expiring in
+month t + 2” (Section 2.1), so a contract must expire after t+2.
+<code class="docutils literal notranslate"><span class="pre">build_futures_panel</span></code> requires both the last trading day and the delivery month
+to be after t+2. Crude oil, heating oil and gasoline expire the month before
+delivery; an earlier version filtered on delivery month only, which held their
+first nearby one contract too close to expiry in almost every month. The
+delivery-month condition is kept because Datastream gives a few contracts a last
+trading day after delivery (Gold Dec-2008, Silver Apr-2004). the Table 4/5 roll check
+accepts a roll on either the delivery or the expiry month.</p>
+<p>Under the old delivery-month rule the conclusions are the same:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Statistic</p></th>
+<th class="head"><p>Paper post-1986</p></th>
+<th class="head"><p>Paper rule (reported)</p></th>
+<th class="head"><p>Delivery-month rule</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Table 2 (7) λ_BM, nearby</p></td>
+<td><p>8.22 (4.09)</p></td>
+<td><p>8.74 (4.16)</p></td>
+<td><p>8.38 (4.11)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Table 2 (7) λ_BM, spreading</p></td>
+<td><p>2.75 (5.10)</p></td>
+<td><p>3.02 (5.39)</p></td>
+<td><p>2.79 (5.30)</p></td>
+</tr>
+<tr class="row-even"><td><p>Table 9 BM nearby α, Szymanowska</p></td>
+<td><p>14.10 (3.72)</p></td>
+<td><p>14.72 (3.74)</p></td>
+<td><p>14.33 (3.67)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Table 9 BM nearby α, BGR</p></td>
+<td><p>12.46 (3.65)</p></td>
+<td><p>13.83 (4.05)</p></td>
+<td><p>12.35 (3.73)</p></td>
+</tr>
+<tr class="row-even"><td><p>Table 9 BM spreading α, Szymanowska</p></td>
+<td><p>4.50 (5.43)</p></td>
+<td><p>5.73 (6.46)</p></td>
+<td><p>5.23 (5.65)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Table 9 BM spreading α, BGR</p></td>
+<td><p>4.61 (5.19)</p></td>
+<td><p>4.97 (5.70)</p></td>
+<td><p>4.34 (4.88)</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The delivery-month column was computed before the signal fix described above (it
+moves the reported column by one Rough Rice observation). The delivery-month rule happens to sit closer to the paper’s Table 9 alphas.
+We report the paper’s stated rule rather than the one that matches better.</p>
+</section>
+<section id="outputs">
+<h2>Outputs<a class="headerlink" href="#outputs" title="Link to this heading">#</a></h2>
+<p>All generated files are ignored by Git. Table 2 writes to <code class="docutils literal notranslate"><span class="pre">_output/table2/</span></code>
+(<code class="docutils literal notranslate"><span class="pre">run_table2.py</span></code>) and Table 9 to <code class="docutils literal notranslate"><span class="pre">_output/table9/</span></code> (<code class="docutils literal notranslate"><span class="pre">run_table9.py</span></code>):</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">table2</span></code> and <code class="docutils literal notranslate"><span class="pre">table2_panel_c</span></code>; <code class="docutils literal notranslate"><span class="pre">table9</span></code>, <code class="docutils literal notranslate"><span class="pre">table9_panel_a</span></code> and
+<code class="docutils literal notranslate"><span class="pre">table9_correlations</span></code>; each as CSV, LaTeX and HTML.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">table2_statistics.csv</span></code> and <code class="docutils literal notranslate"><span class="pre">table9_spanning_statistics.csv</span></code>: unrounded
+coefficients, t statistics, N, dates and the effect of a one-SD move.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">table9_joint_tests.csv</span></code> (GRS and HAC Wald) and
+<code class="docutils literal notranslate"><span class="pre">table2_restriction_test.csv</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">factors_monthly.csv</span></code> and <code class="docutils literal notranslate"><span class="pre">factor_memberships.csv</span></code>: the full monthly audit trail.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">paper_comparison.csv</span></code> in each folder: diagnostic differences, not pass/fail.
+<code class="docutils literal notranslate"><span class="pre">report_tables.py</span></code> puts the like-for-like rows of both side by side
+(<code class="docutils literal notranslate"><span class="pre">_output/report/paper_comparison_post1986.tex</span></code>).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">results.md</span></code>, <code class="docutils literal notranslate"><span class="pre">table2_macros.tex</span></code> / <code class="docutils literal notranslate"><span class="pre">table9_macros.tex</span></code> and <code class="docutils literal notranslate"><span class="pre">run_manifest.json</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">_output/replication/cross_checks.csv</span></code>: Table 9’s factors against Table 5’s
+High4 − Low4 returns.</p></li>
+</ul>
+<p>The report section <code class="docutils literal notranslate"><span class="pre">reports/table2_table9_section.tex</span></code> inputs the LaTeX tables
+and cites every statistic through a generated macro. A test
+(<code class="docutils literal notranslate"><span class="pre">src/test_report.py</span></code>) fails if the section uses a macro the code does not
+generate.</p>
+</section>
+<section id="tests">
+<h2>Tests<a class="headerlink" href="#tests" title="Link to this heading">#</a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">src/test_table2.py</span></code> and <code class="docutils literal notranslate"><span class="pre">src/test_table9.py</span></code> check:</p>
+<ul class="simple">
+<li><p>the M^T2 identity, and that no signal uses the return it predicts;</p></li>
+<li><p>Equations 6–7, including gap handling;</p></li>
+<li><p>recovery of a known slope under two-way fixed effects, and the LSDV R²;</p></li>
+<li><p>clustered t statistics against statsmodels;</p></li>
+<li><p>factor construction, outcome-independent sorts, and invalidation when a
+selected member’s return is missing;</p></li>
+<li><p>that GRS with one asset equals the classical t², and that the robust Wald
+test with one asset equals the HAC t²;</p></li>
+<li><p>recovery of a planted alpha.</p></li>
+</ul>
+<p>CI runs them in <code class="docutils literal notranslate"><span class="pre">.github/workflows/exhibit-tests.yml</span></code>. The real-data
+check that Table 9’s factors equal Table 5’s High4 − Low4 returns
+(<code class="docutils literal notranslate"><span class="pre">src/test_replication_tolerance.py</span></code>) skips without the WRDS cache.</p>
+</section>
+<section id="dataframe-glimpse">
+<h2>DataFrame Glimpse<a class="headerlink" href="#dataframe-glimpse" title="Link to this heading">#</a></h2>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Rows: 26
+Columns: 15
+$ panel                &lt;str&gt; 'A', 'A', 'A', 'A', 'A'
+$ outcome              &lt;str&gt; 'nearby', 'nearby', 'nearby', 'nearby', 'nearby'
+$ model                &lt;str&gt; '(1)', '(2)', '(3)', '(4)', '(5)'
+$ regressor            &lt;str&gt; 'basis_momentum', 'basis_momentum', 'basis_momentum', 'basis_momentum', 'basis'
+$ coef                 &lt;f64&gt; 9.00561560609525, 9.042222646143525, 8.37855084905827, 8.25599677959047, 5.84551667926414
+$ t_stat               &lt;f64&gt; 4.421417808170395, 4.593197305198803, 3.8977645997870667, 4.0690813391363525, 1.4895316276942046
+$ effect_1sd           &lt;f64&gt; 0.630719491865387, 0.6332833114539466, 0.5868022315442414, 0.5782190048330715, 0.1825285056789858
+$ r2                   &lt;f64&gt; 0.006593512264844947, 0.2078584733807467, 0.00985177604434129, 0.21115653352192865, 0.2054287692757263
+$ time_fe             &lt;bool&gt; False, True, False, True, True
+$ commodity_fe        &lt;bool&gt; False, False, True, True, True
+$ n_obs                &lt;i64&gt; 6952, 6952, 6952, 6952, 7052
+$ n_months             &lt;i64&gt; 338, 338, 338, 338, 338
+$ n_commodities        &lt;i64&gt; 21, 21, 21, 21, 21
+$ first_holding_month  &lt;str&gt; '1986-01', '1986-01', '1986-01', '1986-01', '1986-01'
+$ last_holding_month   &lt;str&gt; '2014-02', '2014-02', '2014-02', '2014-02', '2014-02'
+</pre></div>
+</div>
+</section>
+<section id="provenance">
+<h2>Provenance<a class="headerlink" href="#provenance" title="Link to this heading">#</a></h2>
+<p>What this is, where it is, what made it and from what, as <code class="docutils literal notranslate"><span class="pre">index.json</span></code> records it.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>What</p></td>
+<td><p>Dataframe <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions</span></code>, of pipeline <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>Where</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">_output/table2/table2_statistics.csv</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>Content</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">sha256:d95320d31f8e94d9220b9e33d3bf4385be1b69d35baaed50e668d168bbed77e5</span></code> · 3,882 bytes · 26 rows · 15 columns</p></td>
+</tr>
+<tr class="row-odd"><td><p>Built by</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">doit</span></code> in <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>Series</p></td>
+<td><p>15 columns documented</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="dataframe-manifest">
+<h2>Dataframe Manifest<a class="headerlink" href="#dataframe-manifest" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Dataframe Name</p></th>
+<th class="head"><p>Table 2 pooled regression statistics</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Dataframe ID</p></td>
+<td><p><a class="reference internal" href="#"><span class="std std-doc">table2_pooled_regressions</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Sources</p></td>
+<td><p>WRDS Datastream tr_ds_fut; the shared futures panel, returns and signals</p></td>
+</tr>
+<tr class="row-even"><td><p>Providers</p></td>
+<td><p>WRDS / LSEG Datastream</p></td>
+</tr>
+<tr class="row-odd"><td><p>Dataframe Path</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">_output/table2/table2_statistics.csv</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Linked Charts:</strong></p>
+<ul class="simple">
+<li><p>None</p></li>
+</ul>
+</section>
+<section id="pipeline-manifest">
+<h2>Pipeline Manifest<a class="headerlink" href="#pipeline-manifest" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Pipeline Name</p></th>
+<th class="head"><p>p09_boons_prado_2019</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Pipeline ID</p></td>
+<td><p><a class="reference internal" href="../../../index.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Maintainer</p></td>
+<td><p>Basis-Momentum Team</p></td>
+</tr>
+<tr class="row-even"><td><p>Contributors</p></td>
+<td><p>Basis-Momentum Team</p></td>
+</tr>
+<tr class="row-odd"><td><p>Repository</p></td>
+<td><p><a class="github reference external" href="https://github.com/khammonds530-max/p09_boons_prado_2019">khammonds530-max/p09_boons_prado_2019</a></p></td>
+</tr>
+<tr class="row-even"><td><p>Pipeline Web Page</p></td>
+<td><p><a href="file:///Users/anikakrishnaswamy/Documents/GitHub/p09_boons_prado_2019/docs/index.html">Pipeline Web Page</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>OS Compatibility</p></td>
+<td><p>Windows, Linux, macOS</p></td>
+</tr>
+<tr class="row-even"><td><p>Linked Dataframes</p></td>
+<td><p><a class="reference internal" href="commodity_overview.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:commodity_overview</span></a><br>  <a class="reference internal" href="databento_matched_returns.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:databento_matched_returns</span></a><br>  <a class="reference internal" href="databento_validation.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:databento_validation</span></a><br>  <a class="reference internal" href="extension_case_study_contributions.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions</span></a><br>  <a class="reference internal" href="extension_costs_net_returns.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns</span></a><br>  <a class="reference internal" href="extension_monitor_long_short.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:extension_monitor_long_short</span></a><br>  <a class="reference internal" href="extension_monitor_rolling.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling</span></a><br>  <a class="reference internal" href="extension_monitor_tracking.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking</span></a><br>  <a class="reference internal" href="extension_robustness_exclusions.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions</span></a><br>  <a class="reference internal" href="futures_coverage_data.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:futures_coverage_data</span></a><br>  <a class="reference internal" href="table1_monthly_returns.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:table1_monthly_returns</span></a><br>  <a class="reference internal" href="table1_statistics.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:table1_statistics</span></a><br>  <a class="reference internal" href="#"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions</span></a><br>  <a class="reference internal" href="table4_statistics.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:table4_statistics</span></a><br>  <a class="reference internal" href="table5_statistics.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:table5_statistics</span></a><br>  <a class="reference internal" href="table9_factor_returns.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:table9_factor_returns</span></a><br>  <a class="reference internal" href="table9_spanning_statistics.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics</span></a><br>  <a class="reference internal" href="update_statistics.html"><span class="std std-doc">khammonds530-max/p09_boons_prado_2019:update_statistics</span></a><br></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Build Commands:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">doit</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+<div class="section ablog__blog_comments">
+   
+</div>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="table1_statistics.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table1_statistics</span></code> - Table 1 portfolio statistics</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="table4_statistics.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table4_statistics</span></code> - Table 4 maturity statistics</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Dataframe: <code class="docutils literal notranslate"><span class="pre">khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions</span></code> - Table 2 pooled regression statistics</a></li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#tables-2-and-9-pooled-regressions-and-factor-spanning-tests">Tables 2 and 9 — Pooled regressions and factor spanning tests</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#run-from-a-clean-clone">Run from a clean clone</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-it-builds-on-the-existing-pipeline">How it builds on the existing pipeline</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#table-2-method">Table 2 method</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#table-9-method">Table 9 method</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#results-versus-the-paper-generated-in-results-md">Results versus the paper (generated in <code class="docutils literal notranslate"><span class="pre">results.md</span></code>)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#basis-and-spreading-returns">Basis and spreading returns</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validation-against-table-5-replication-cross-checks-csv">Validation against Table 5 (<code class="docutils literal notranslate"><span class="pre">replication/cross_checks.csv</span></code>)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#roll-rule-and-robustness">Roll rule and robustness</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#outputs">Outputs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tests">Tests</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-glimpse">DataFrame Glimpse</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#provenance">Provenance</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-manifest">Dataframe Manifest</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pipeline-manifest">Pipeline Manifest</a></li>
+</ul>
+</li>
+</ul>
+
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Basis-Momentum Team
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026, Basis-Momentum Team.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,4171 @@
+{
+  "schema": "chartbook/index/v1",
+  "generated_at": "2026-12-08T15:28:53Z",
+  "generator": {
+    "name": "chartbook",
+    "version": "0.6.0"
+  },
+  "root": "khammonds530-max/p09_boons_prado_2019",
+  "records": [
+    {
+      "kind": "Pipeline",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019",
+      "name": "p09_boons_prado_2019",
+      "description": "Replication of Boons and Prado (2019) - Basis-Momentum.",
+      "maintainer": "Basis-Momentum Team",
+      "contributors": [
+        "Basis-Momentum Team"
+      ],
+      "repo_url": "https://github.com/khammonds530-max/p09_boons_prado_2019",
+      "copyright": "2026",
+      "os_compatibility": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "location": {
+        "kind": "path"
+      },
+      "scripts": {
+        "build": "doit"
+      },
+      "assets": [
+        "khammonds530-max/p09_boons_prado_2019:commodity_overview",
+        "khammonds530-max/p09_boons_prado_2019:databento_matched_returns",
+        "khammonds530-max/p09_boons_prado_2019:databento_validation",
+        "khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions",
+        "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns",
+        "khammonds530-max/p09_boons_prado_2019:extension_monitor_long_short",
+        "khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling",
+        "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+        "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+        "khammonds530-max/p09_boons_prado_2019:futures_coverage_data",
+        "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns",
+        "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+        "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+        "khammonds530-max/p09_boons_prado_2019:table4_statistics",
+        "khammonds530-max/p09_boons_prado_2019:table5_statistics",
+        "khammonds530-max/p09_boons_prado_2019:table9_factor_returns",
+        "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+        "khammonds530-max/p09_boons_prado_2019:update_statistics",
+        "khammonds530-max/p09_boons_prado_2019:chart/data_coverage",
+        "khammonds530-max/p09_boons_prado_2019:chart/data_validation",
+        "khammonds530-max/p09_boons_prado_2019:chart/drawdown_attribution",
+        "khammonds530-max/p09_boons_prado_2019:chart/historical_figure1",
+        "khammonds530-max/p09_boons_prado_2019:chart/monitor_performance",
+        "khammonds530-max/p09_boons_prado_2019:chart/robustness",
+        "khammonds530-max/p09_boons_prado_2019:chart/trading_costs",
+        "khammonds530-max/p09_boons_prado_2019:chart/update_interactive",
+        "khammonds530-max/p09_boons_prado_2019:notebook/table4_table5"
+      ],
+      "docs": {
+        "path": "./README.md",
+        "content_hash": "sha256:a64e9bdb68cebfb6e0f1be18ef7049d9dd98f57fa682e25675e71f0db54d753a"
+      },
+      "site_dir": {
+        "path": "docs_src/site"
+      },
+      "site_pages": [
+        "data_pull_methodology.md",
+        "extension_methodology.md",
+        "index_toc.md",
+        "project_overview.md",
+        "table1_figure1_methodology.md",
+        "table2_table9_methodology.md",
+        "table4_table5_methodology.md"
+      ],
+      "code_changed_at": "2026-12-08T08:55:09Z"
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:commodity_overview",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "commodity_overview"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Commodity data coverage summary",
+      "description": "Commodity-level coverage and availability diagnostics.",
+      "location": {
+        "kind": "file",
+        "path": "_output/commodity_overview.csv",
+        "modified_at": "2026-12-06T20:28:40Z"
+      },
+      "content_hash": "sha256:26059e10cad012bce4cb5308f1fa90e8963a8d5037d1c05636fa86c8823cd4e8",
+      "size_bytes": 1509,
+      "glimpse": "Rows: 21\nColumns: 6\n$ Commodity                 <str> 'Cocoa', 'Coffee', 'Copper', 'Corn', 'Cotton'\n$ Exchange                  <str> 'NYBOT/ICE', 'NYBOT/ICE', 'COMEX', 'CBOT', 'NYBOT/ICE'\n$ Sample Start              <str> '1973-08', '1977-11', '1988-07', '1973-01', '1977-10'\n$ Months                    <i64> 487, 436, 308, 494, 437\n$ Mean Nearby Return (%)    <f64> 0.286906818785412, 0.2254127802233724, 0.9401142422793385, -0.06228345554125157, 0.0979409422483147\n$ Mean Spreading Return (%) <f64> -0.021851251579838825, 0.05661876190310647, -0.00754357494357086, -0.14945939305550146, -0.15723140104082758\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 21,
+      "columns": [
+        {
+          "name": "Commodity",
+          "dtype": "string"
+        },
+        {
+          "name": "Exchange",
+          "dtype": "string"
+        },
+        {
+          "name": "Sample Start",
+          "dtype": "string"
+        },
+        {
+          "name": "Months",
+          "dtype": "int64"
+        },
+        {
+          "name": "Mean Nearby Return (%)",
+          "dtype": "float64"
+        },
+        {
+          "name": "Mean Spreading Return (%)",
+          "dtype": "float64"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream",
+        "Databento"
+      ],
+      "sources": [
+        "Shared futures dataset; WRDS Datastream and Databento"
+      ],
+      "docs": {
+        "path": "docs_src/site/data_pull_methodology.md",
+        "content_hash": "sha256:d5e9609e1fab5b2b7bb59b438721af37cd7b741423891ac6e9fc944eaf8c8029"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:commodity_overview#Commodity",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "commodity_overview",
+        "part": "Commodity"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:commodity_overview",
+      "column": "Commodity",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:commodity_overview#Exchange",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "commodity_overview",
+        "part": "Exchange"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:commodity_overview",
+      "column": "Exchange",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:commodity_overview#Months",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "commodity_overview",
+        "part": "Months"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:commodity_overview",
+      "column": "Months",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_matched_returns"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Matched first-nearby returns by data provider",
+      "description": "Matched commodity-month return pairs underlying the validation scatterplot.",
+      "location": {
+        "kind": "file",
+        "path": "_output/chartbook/databento_matched_returns.csv",
+        "modified_at": "2026-12-08T15:28:52Z"
+      },
+      "content_hash": "sha256:266cc62c5b496d4a0aeb1b9b9bf0d39434a2ea01c78103353f1dceeff1c71f16",
+      "size_bytes": 282873,
+      "glimpse": "Rows: 3046\nColumns: 8\n$ month                      <str> '2010-06', '2010-07', '2010-08', '2010-09', '2010-10'\n$ contract_month_datastream  <str> '2010-09', '2010-12', '2010-12', '2010-12', '2011-03'\n$ monthly_return_datastream  <f64> 0.0827015851137147, 0.0799016594960049, 0.128628343767786, 0.17397881996974274, -0.08571428571428574\n$ contract_month_databento   <str> '2010-09', '2010-12', '2010-12', '2010-12', '2011-03'\n$ monthly_return_databento   <f64> 0.0827015851137147, 0.0799016594960049, 0.128628343767786, 0.17397881996974274, -0.08571428571428574\n$ same_contract             <bool> True, True, True, True, True\n$ difference                 <f64> 0.0, 0.0, 0.0, 0.0, 0.0\n$ commodity                  <str> 'Corn', 'Corn', 'Corn', 'Corn', 'Corn'\n\n",
+      "row_count": 3046,
+      "columns": [
+        {
+          "name": "month",
+          "dtype": "string"
+        },
+        {
+          "name": "contract_month_datastream",
+          "dtype": "string"
+        },
+        {
+          "name": "monthly_return_datastream",
+          "dtype": "float64"
+        },
+        {
+          "name": "contract_month_databento",
+          "dtype": "string"
+        },
+        {
+          "name": "monthly_return_databento",
+          "dtype": "float64"
+        },
+        {
+          "name": "same_contract",
+          "dtype": "boolean"
+        },
+        {
+          "name": "difference",
+          "dtype": "float64"
+        },
+        {
+          "name": "commodity",
+          "dtype": "string"
+        }
+      ],
+      "date_col": "month",
+      "providers": [
+        "WRDS / LSEG Datastream",
+        "Databento"
+      ],
+      "sources": [
+        "WRDS Datastream tr_ds_fut; Databento GLBX.MDP3; shared return construction"
+      ],
+      "docs": {
+        "path": "docs_src/site/data_pull_methodology.md",
+        "content_hash": "sha256:d5e9609e1fab5b2b7bb59b438721af37cd7b741423891ac6e9fc944eaf8c8029"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns#contract_month_datastream",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_matched_returns",
+        "part": "contract_month_datastream"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns",
+      "column": "contract_month_datastream",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns#monthly_return_datastream",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_matched_returns",
+        "part": "monthly_return_datastream"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns",
+      "column": "monthly_return_datastream",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns#contract_month_databento",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_matched_returns",
+        "part": "contract_month_databento"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns",
+      "column": "contract_month_databento",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns#monthly_return_databento",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_matched_returns",
+        "part": "monthly_return_databento"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns",
+      "column": "monthly_return_databento",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns#same_contract",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_matched_returns",
+        "part": "same_contract"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns",
+      "column": "same_contract",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns#difference",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_matched_returns",
+        "part": "difference"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns",
+      "column": "difference",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns#commodity",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_matched_returns",
+        "part": "commodity"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_matched_returns",
+      "column": "commodity",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Datastream–Databento reconciliation",
+      "description": "Commodity-level matched-contract return validation statistics.",
+      "location": {
+        "kind": "file",
+        "path": "_output/validation/databento_validation.csv",
+        "modified_at": "2026-12-06T20:03:00Z"
+      },
+      "content_hash": "sha256:2023f81503140ac417e8a5504cd55df087222b00791b3385c1eb37eaeaf51a0c",
+      "size_bytes": 2076,
+      "glimpse": "Rows: 17\nColumns: 13\n$ commodity                        <str> 'Corn', 'Wheat', 'Oats', 'Rough Rice', 'Soybeans'\n$ databento_unit_factor            <f64> 1.0, 1.0, 1.0, 100.0, 1.0\n$ first_month                      <str> '2010-06', '2010-06', '2010-06', '2010-06', '2010-06'\n$ last_month                       <str> '2026-02', '2026-02', '2026-02', '2026-02', '2026-02'\n$ matched_prices                   <i64> 2756, 2421, 2180, 1291, 3738\n$ share_prices_within              <f64> 1.0, 1.0, 1.0, 1.0, 1.0\n$ median_abs_price_difference_pct  <f64> 0.0, 0.0, 0.0, 0.0, 0.0\n$ matched_months                   <i64> 184, 184, 184, 184, 184\n$ share_same_contract              <f64> 1.0, 1.0, 1.0, 1.0, 1.0\n$ share_returns_within             <f64> 1.0, 1.0, 1.0, 1.0, 1.0\n$ mean_abs_return_difference_pp    <f64> 0.0, 0.0, 0.0, 9.469834843043547e-07, 0.0\n$ return_correlation               <f64> 1.0, 1.0, 1.0, 0.9999999999993576, 1.0\n$ passes                          <bool> True, True, True, True, True\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 17,
+      "columns": [
+        {
+          "name": "commodity",
+          "dtype": "string"
+        },
+        {
+          "name": "databento_unit_factor",
+          "dtype": "float64"
+        },
+        {
+          "name": "first_month",
+          "dtype": "string"
+        },
+        {
+          "name": "last_month",
+          "dtype": "string"
+        },
+        {
+          "name": "matched_prices",
+          "dtype": "int64"
+        },
+        {
+          "name": "share_prices_within",
+          "dtype": "float64"
+        },
+        {
+          "name": "median_abs_price_difference_pct",
+          "dtype": "float64"
+        },
+        {
+          "name": "matched_months",
+          "dtype": "int64"
+        },
+        {
+          "name": "share_same_contract",
+          "dtype": "float64"
+        },
+        {
+          "name": "share_returns_within",
+          "dtype": "float64"
+        },
+        {
+          "name": "mean_abs_return_difference_pp",
+          "dtype": "float64"
+        },
+        {
+          "name": "return_correlation",
+          "dtype": "float64"
+        },
+        {
+          "name": "passes",
+          "dtype": "boolean"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream",
+        "Databento"
+      ],
+      "sources": [
+        "WRDS Datastream and Databento overlapping futures data"
+      ],
+      "docs": {
+        "path": "docs_src/site/data_pull_methodology.md",
+        "content_hash": "sha256:d5e9609e1fab5b2b7bb59b438721af37cd7b741423891ac6e9fc944eaf8c8029"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#commodity",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "commodity"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "commodity",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#databento_unit_factor",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "databento_unit_factor"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "databento_unit_factor",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#first_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "first_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "first_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#last_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "last_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "last_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#matched_prices",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "matched_prices"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "matched_prices",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#share_prices_within",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "share_prices_within"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "share_prices_within",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#median_abs_price_difference_pct",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "median_abs_price_difference_pct"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "median_abs_price_difference_pct",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#matched_months",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "matched_months"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "matched_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#share_same_contract",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "share_same_contract"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "share_same_contract",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#share_returns_within",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "share_returns_within"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "share_returns_within",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#mean_abs_return_difference_pp",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "mean_abs_return_difference_pp"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "mean_abs_return_difference_pp",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#return_correlation",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "return_correlation"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "return_correlation",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:databento_validation#passes",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "databento_validation",
+        "part": "passes"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:databento_validation",
+      "column": "passes",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_case_study_contributions"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Basis-Momentum Monitor: who caused the worst drawdown",
+      "description": "Each commodity's summed contribution to nearby BM High4-Low4 over its worst drawdown since the paper's sample, by long and short leg.",
+      "location": {
+        "kind": "file",
+        "path": "_output/extension/case_study_contributions.csv",
+        "modified_at": "2026-12-06T20:28:39Z"
+      },
+      "content_hash": "sha256:1ab9d5c98af8b09ed87ab37dab93fefa1edac9a3db7cb639c79041fb92995d6f",
+      "size_bytes": 1379,
+      "glimpse": "Rows: 35\nColumns: 4\n$ portfolio    <str> 'Low4', 'Low4', 'Low4', 'Low4', 'Low4'\n$ commodity    <str> 'Lumber', 'Oats', 'Gasoline', 'Crude Oil', 'Live Cattle'\n$ months_held  <i64> 28, 21, 17, 15, 48\n$ contribution <f64> -0.3408253477259856, -0.21758260253762754, -0.2099928826692981, -0.18886881236294636, -0.12832695834998456\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 35,
+      "columns": [
+        {
+          "name": "portfolio",
+          "dtype": "string"
+        },
+        {
+          "name": "commodity",
+          "dtype": "string"
+        },
+        {
+          "name": "months_held",
+          "dtype": "int64"
+        },
+        {
+          "name": "contribution",
+          "dtype": "float64"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream"
+      ],
+      "sources": [
+        "WRDS Datastream tr_ds_fut; Table 1 memberships and next-month nearby returns"
+      ],
+      "docs": {
+        "path": "docs_src/site/extension_methodology.md",
+        "content_hash": "sha256:9aa304a6271f1e06e12b2bc14aaa3f92a44f7ca1452e4d0e5617267271669605"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions#portfolio",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_case_study_contributions",
+        "part": "portfolio"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions",
+      "column": "portfolio",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions#commodity",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_case_study_contributions",
+        "part": "commodity"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions",
+      "column": "commodity",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions#months_held",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_case_study_contributions",
+        "part": "months_held"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions",
+      "column": "months_held",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions#contribution",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_case_study_contributions",
+        "part": "contribution"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions",
+      "column": "contribution",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_costs_net_returns"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Basis-Momentum Monitor: returns after trading costs",
+      "description": "BM High4-Low4 net returns for a grid of costs per unit traded, with turnover (including contract rolls) and break-even costs.",
+      "location": {
+        "kind": "file",
+        "path": "_output/extension/costs_net_returns.csv",
+        "modified_at": "2026-12-06T20:28:39Z"
+      },
+      "content_hash": "sha256:f346185151f8732c7a920b7ed4b4a2b32973bd59ff16be708c6239f5966cdc30",
+      "size_bytes": 5217,
+      "glimpse": "Rows: 36\nColumns: 10\n$ period                    <str> 'Paper sample', 'Paper sample', 'Paper sample', 'Paper sample', 'Paper sample'\n$ cost_bps                  <i64> 0, 2, 5, 10, 20\n$ avg_ret                   <f64> 17.6454357386794, 16.989530694169016, 16.005673127403437, 14.365910516127474, 11.086385293575544\n$ t_stat                    <f64> 4.43218049584044, 4.267915292321513, 4.02140398581146, 3.61027262493957, 2.7871221172727263\n$ sharpe                    <f64> 0.8363597244262994, 0.8053626112724345, 0.758845523673181, 0.681264361984362, 0.525934511947859\n$ n_months                  <i64> 337, 337, 337, 337, 337\n$ break_even_bps            <f64> 53.8048483888433, 53.8048483888433, 53.8048483888433, 53.8048483888433, 53.8048483888433\n$ avg_monthly_turnover      <f64> 2.73293768545994, 2.73293768545994, 2.73293768545994, 2.73293768545994, 2.73293768545994\n$ avg_monthly_roll_turnover <f64> 1.967359050445104, 1.967359050445104, 1.967359050445104, 1.967359050445104, 1.967359050445104\n$ metric                    <str> 'nearby', 'nearby', 'nearby', 'nearby', 'nearby'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 36,
+      "columns": [
+        {
+          "name": "period",
+          "dtype": "string"
+        },
+        {
+          "name": "cost_bps",
+          "dtype": "int64"
+        },
+        {
+          "name": "avg_ret",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_stat",
+          "dtype": "float64"
+        },
+        {
+          "name": "sharpe",
+          "dtype": "float64"
+        },
+        {
+          "name": "n_months",
+          "dtype": "int64"
+        },
+        {
+          "name": "break_even_bps",
+          "dtype": "float64"
+        },
+        {
+          "name": "avg_monthly_turnover",
+          "dtype": "float64"
+        },
+        {
+          "name": "avg_monthly_roll_turnover",
+          "dtype": "float64"
+        },
+        {
+          "name": "metric",
+          "dtype": "string"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream"
+      ],
+      "sources": [
+        "WRDS Datastream tr_ds_fut; Table 1 memberships and the shared panel's contract codes"
+      ],
+      "docs": {
+        "path": "docs_src/site/extension_methodology.md",
+        "content_hash": "sha256:9aa304a6271f1e06e12b2bc14aaa3f92a44f7ca1452e4d0e5617267271669605"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns#period",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_costs_net_returns",
+        "part": "period"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns",
+      "column": "period",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns#cost_bps",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_costs_net_returns",
+        "part": "cost_bps"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns",
+      "column": "cost_bps",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns#avg_ret",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_costs_net_returns",
+        "part": "avg_ret"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns",
+      "column": "avg_ret",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns#t_stat",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_costs_net_returns",
+        "part": "t_stat"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns",
+      "column": "t_stat",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns#sharpe",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_costs_net_returns",
+        "part": "sharpe"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns",
+      "column": "sharpe",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns#n_months",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_costs_net_returns",
+        "part": "n_months"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns",
+      "column": "n_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns#break_even_bps",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_costs_net_returns",
+        "part": "break_even_bps"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns",
+      "column": "break_even_bps",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns#avg_monthly_turnover",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_costs_net_returns",
+        "part": "avg_monthly_turnover"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns",
+      "column": "avg_monthly_turnover",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns#avg_monthly_roll_turnover",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_costs_net_returns",
+        "part": "avg_monthly_roll_turnover"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns",
+      "column": "avg_monthly_roll_turnover",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns#metric",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_costs_net_returns",
+        "part": "metric"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns",
+      "column": "metric",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_long_short",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_long_short"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Monthly basis-momentum monitor returns",
+      "description": "High4-minus-Low4 nearby and spreading monthly returns.",
+      "location": {
+        "kind": "file",
+        "path": "_output/extension/monitor_long_short.csv",
+        "modified_at": "2026-12-06T20:28:39Z"
+      },
+      "content_hash": "sha256:293bbc83018608de7cedac1ed34aec462a3e030ca9f4094e2dd23eca68064150",
+      "size_bytes": 24665,
+      "glimpse": "Rows: 491\nColumns: 3\n$ holding_month <str> '1986-02', '1986-03', '1986-04', '1986-05', '1986-06'\n$ nearby        <f64> -0.07869211932799236, 0.05165271729191, 0.17846020970608326, 0.06170740007258732, -0.0735148793188533\n$ spreading     <f64> -0.00717468278480049, 0.04707495690336444, 0.0320805484979325, -0.0038894448972233153, -0.01344576865649555\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 491,
+      "columns": [
+        {
+          "name": "holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "nearby",
+          "dtype": "float64"
+        },
+        {
+          "name": "spreading",
+          "dtype": "float64"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream",
+        "Databento"
+      ],
+      "sources": [
+        "Extension portfolio construction; WRDS Datastream and Databento"
+      ],
+      "docs": {
+        "path": "docs_src/site/extension_methodology.md",
+        "content_hash": "sha256:9aa304a6271f1e06e12b2bc14aaa3f92a44f7ca1452e4d0e5617267271669605"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_long_short#holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_long_short",
+        "part": "holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_long_short",
+      "column": "holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_long_short#nearby",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_long_short",
+        "part": "nearby"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_long_short",
+      "column": "nearby",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_long_short#spreading",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_long_short",
+        "part": "spreading"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_long_short",
+      "column": "spreading",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_rolling"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Rolling monitor statistics",
+      "description": "Rolling annualized return, t statistic and observation count.",
+      "location": {
+        "kind": "file",
+        "path": "_output/extension/monitor_rolling.csv",
+        "modified_at": "2026-12-06T20:28:39Z"
+      },
+      "content_hash": "sha256:4afa99f0d5ddecbd6eda41db337a959df25a88dc2f14bd93366c2378c853f74f",
+      "size_bytes": 53586,
+      "glimpse": "Rows: 980\nColumns: 5\n$ holding_month <str> '1986-02', '1986-03', '1986-04', '1986-05', '1986-06'\n$ avg_ret       <f64> null, null, null, null, null\n$ t_stat        <f64> null, null, null, null, null\n$ n_months      <f64> null, null, null, null, null\n$ metric        <str> 'nearby', 'nearby', 'nearby', 'nearby', 'nearby'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 980,
+      "columns": [
+        {
+          "name": "holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "avg_ret",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_stat",
+          "dtype": "float64"
+        },
+        {
+          "name": "n_months",
+          "dtype": "float64"
+        },
+        {
+          "name": "metric",
+          "dtype": "string"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream",
+        "Databento"
+      ],
+      "sources": [
+        "Extension monitor monthly long-short returns"
+      ],
+      "docs": {
+        "path": "docs_src/site/extension_methodology.md",
+        "content_hash": "sha256:9aa304a6271f1e06e12b2bc14aaa3f92a44f7ca1452e4d0e5617267271669605"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling#holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_rolling",
+        "part": "holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling",
+      "column": "holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling#avg_ret",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_rolling",
+        "part": "avg_ret"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling",
+      "column": "avg_ret",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling#t_stat",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_rolling",
+        "part": "t_stat"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling",
+      "column": "t_stat",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling#n_months",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_rolling",
+        "part": "n_months"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling",
+      "column": "n_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling#metric",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_rolling",
+        "part": "metric"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling",
+      "column": "metric",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Basis-Momentum Monitor: positions and tracking",
+      "description": "BM, basis and momentum portfolio statistics in the paper sample, since the paper's sample, since publication and over the last 36 and 12 months.",
+      "location": {
+        "kind": "file",
+        "path": "_output/extension/monitor_tracking.csv",
+        "modified_at": "2026-12-06T20:28:39Z"
+      },
+      "content_hash": "sha256:dba8549e7c52bf1939718a3ef3f009046035e0801679ded7a92535037fe187e8",
+      "size_bytes": 18553,
+      "glimpse": "Rows: 120\nColumns: 12\n$ period              <str> 'Paper sample', 'Paper sample', 'Paper sample', 'Paper sample', 'Paper sample'\n$ signal              <str> 'bm12', 'bm12', 'bm12', 'bm12', 'bm12'\n$ metric              <str> 'nearby', 'nearby', 'nearby', 'nearby', 'spreading'\n$ portfolio           <str> 'Low4', 'Mid', 'High4', 'High4-Low4', 'Low4'\n$ n_months            <i64> 337, 332, 337, 337, 337\n$ avg_ret             <f64> -2.806422048444544, 1.795945179182264, 14.839013690234863, 17.6454357386794, -4.535051471893425\n$ t_stat              <f64> -0.951043142114307, 0.691255291088349, 4.355116011538, 4.43218049584044, -7.338415794290696\n$ sharpe              <f64> -0.17946339978769654, 0.13141957237981308, 0.8218175299207435, 0.8363597244262994, -1.384771088902767\n$ t_hac1              <f64> -0.971480137970635, 0.6908186654502944, 4.345667652822957, 4.63493589144064, -6.7243274922306435\n$ first_holding_month <str> '1986-02', '1986-02', '1986-02', '1986-02', '1986-02'\n$ last_holding_month  <str> '2014-02', '2014-02', '2014-02', '2014-02', '2014-02'\n$ window              <str> '1986-02 to 2014-02', '1986-02 to 2014-02', '1986-02 to 2014-02', '1986-02 to 2014-02', '1986-02 to 2014-02'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 120,
+      "columns": [
+        {
+          "name": "period",
+          "dtype": "string"
+        },
+        {
+          "name": "signal",
+          "dtype": "string"
+        },
+        {
+          "name": "metric",
+          "dtype": "string"
+        },
+        {
+          "name": "portfolio",
+          "dtype": "string"
+        },
+        {
+          "name": "n_months",
+          "dtype": "int64"
+        },
+        {
+          "name": "avg_ret",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_stat",
+          "dtype": "float64"
+        },
+        {
+          "name": "sharpe",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_hac1",
+          "dtype": "float64"
+        },
+        {
+          "name": "first_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "last_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "window",
+          "dtype": "string"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream"
+      ],
+      "sources": [
+        "WRDS Datastream tr_ds_fut; Table 1 sorts from table1.py"
+      ],
+      "docs": {
+        "path": "docs_src/site/extension_methodology.md",
+        "content_hash": "sha256:9aa304a6271f1e06e12b2bc14aaa3f92a44f7ca1452e4d0e5617267271669605"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking#period",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking",
+        "part": "period"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "column": "period",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking#signal",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking",
+        "part": "signal"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "column": "signal",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking#metric",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking",
+        "part": "metric"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "column": "metric",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking#portfolio",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking",
+        "part": "portfolio"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "column": "portfolio",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking#n_months",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking",
+        "part": "n_months"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "column": "n_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking#avg_ret",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking",
+        "part": "avg_ret"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "column": "avg_ret",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking#t_stat",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking",
+        "part": "t_stat"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "column": "t_stat",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking#sharpe",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking",
+        "part": "sharpe"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "column": "sharpe",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking#t_hac1",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking",
+        "part": "t_hac1"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "column": "t_hac1",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking#first_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking",
+        "part": "first_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "column": "first_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking#last_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking",
+        "part": "last_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "column": "last_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking#window",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_monitor_tracking",
+        "part": "window"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking",
+      "column": "window",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Basis-Momentum Monitor: robustness to dropping commodities",
+      "description": "BM High4-Low4 statistics after dropping each commodity, each sector, or the five markets with the lowest total open interest.",
+      "location": {
+        "kind": "file",
+        "path": "_output/extension/robustness_exclusions.csv",
+        "modified_at": "2026-12-06T20:28:39Z"
+      },
+      "content_hash": "sha256:cb201c3e4899e9d50887bea25bfb3ffc142329c70c45d18abcaa87fbe77859fc",
+      "size_bytes": 21522,
+      "glimpse": "Rows: 120\nColumns: 13\n$ label               <str> 'Baseline (all commodities)', 'Baseline (all commodities)', 'Baseline (all commodities)', 'Baseline (all commodities)', 'Without Cocoa'\n$ kind                <str> 'baseline', 'baseline', 'baseline', 'baseline', 'leave_one_out'\n$ excluded            <str> null, null, null, null, 'Cocoa'\n$ period              <str> 'Paper sample', 'Paper sample', 'Full sample', 'Full sample', 'Paper sample'\n$ metric              <str> 'nearby', 'spreading', 'nearby', 'spreading', 'nearby'\n$ n_months            <i64> 337, 337, 490, 490, 337\n$ avg_ret             <f64> 17.6454357386794, 5.455087944331184, 14.712459327553365, 4.298995080096724, 17.75601200594566\n$ t_stat              <f64> 4.43218049584044, 6.05041480278318, 4.32368291497216, 5.755472371285163, 4.503880357864538\n$ sharpe              <f64> 0.8363597244262994, 1.1417231906213228, 0.676622475437127, 0.9006862991001807, 0.8498896059146904\n$ t_hac1              <f64> 4.63493589144064, 6.120341426432356, 4.373099485122957, 5.693658879604572, 4.61789024751583\n$ first_holding_month <str> '1986-02', '1986-02', '1986-02', '1986-02', '1986-02'\n$ last_holding_month  <str> '2014-02', '2014-02', '2026-11', '2026-11', '2014-02'\n$ window              <str> '1986-02 to 2014-02', '1986-02 to 2014-02', '1986-02 to 2026-11', '1986-02 to 2026-11', '1986-02 to 2014-02'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 120,
+      "columns": [
+        {
+          "name": "label",
+          "dtype": "string"
+        },
+        {
+          "name": "kind",
+          "dtype": "string"
+        },
+        {
+          "name": "excluded",
+          "dtype": "string"
+        },
+        {
+          "name": "period",
+          "dtype": "string"
+        },
+        {
+          "name": "metric",
+          "dtype": "string"
+        },
+        {
+          "name": "n_months",
+          "dtype": "int64"
+        },
+        {
+          "name": "avg_ret",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_stat",
+          "dtype": "float64"
+        },
+        {
+          "name": "sharpe",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_hac1",
+          "dtype": "float64"
+        },
+        {
+          "name": "first_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "last_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "window",
+          "dtype": "string"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream"
+      ],
+      "sources": [
+        "WRDS Datastream tr_ds_fut; Table 1 sorts; open interest from the clean per-commodity files"
+      ],
+      "docs": {
+        "path": "docs_src/site/extension_methodology.md",
+        "content_hash": "sha256:9aa304a6271f1e06e12b2bc14aaa3f92a44f7ca1452e4d0e5617267271669605"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#label",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "label"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "label",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#kind",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "kind"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "kind",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#excluded",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "excluded"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "excluded",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#period",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "period"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "period",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#metric",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "metric"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "metric",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#n_months",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "n_months"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "n_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#avg_ret",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "avg_ret"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "avg_ret",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#t_stat",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "t_stat"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "t_stat",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#sharpe",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "sharpe"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "sharpe",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#t_hac1",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "t_hac1"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "t_hac1",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#first_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "first_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "first_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#last_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "last_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "last_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions#window",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "extension_robustness_exclusions",
+        "part": "window"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions",
+      "column": "window",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:futures_coverage_data",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "futures_coverage_data"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Monthly commodity signal coverage",
+      "description": "Commodity-month observations underlying the historical coverage figure, including whether all three portfolio formation signals are available.",
+      "location": {
+        "kind": "file",
+        "path": "_output/chartbook/futures_coverage_data.csv",
+        "modified_at": "2026-12-08T15:28:51Z"
+      },
+      "content_hash": "sha256:1efee54e2d8c5f0b2a5e4ea7c366694e321c32c31835f0ae80a43cae6e4fb189",
+      "size_bytes": 310558,
+      "glimpse": "Rows: 12469\nColumns: 3\n$ commodity  <str> 'Cocoa', 'Cocoa', 'Cocoa', 'Cocoa', 'Cocoa'\n$ month      <str> '1973-08-01', '1973-09-01', '1973-10-01', '1973-11-01', '1973-12-01'\n$ complete  <bool> False, False, False, False, False\n\n",
+      "last_dates": {
+        "min": "2026-11-01 00:00:00",
+        "max": "2026-11-01 00:00:00"
+      },
+      "row_count": 12469,
+      "columns": [
+        {
+          "name": "commodity",
+          "dtype": "string"
+        },
+        {
+          "name": "month",
+          "dtype": "string"
+        },
+        {
+          "name": "complete",
+          "dtype": "boolean"
+        }
+      ],
+      "date_range": {
+        "first": "1973-01-01T00:00:00",
+        "last": "2026-11-01T00:00:00"
+      },
+      "date_col": "month",
+      "providers": [
+        "WRDS / LSEG Datastream",
+        "Databento"
+      ],
+      "sources": [
+        "Shared futures signals dataset; WRDS Datastream and Databento"
+      ],
+      "docs": {
+        "path": "docs_src/site/data_pull_methodology.md",
+        "content_hash": "sha256:d5e9609e1fab5b2b7bb59b438721af37cd7b741423891ac6e9fc944eaf8c8029"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:futures_coverage_data#commodity",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "futures_coverage_data",
+        "part": "commodity"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:futures_coverage_data",
+      "column": "commodity",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:futures_coverage_data#complete",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "futures_coverage_data",
+        "part": "complete"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:futures_coverage_data",
+      "column": "complete",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_monthly_returns"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Monthly Commodity Portfolio Returns",
+      "description": "Monthly returns for portfolios sorted on basis-momentum, basis, and momentum.",
+      "location": {
+        "kind": "file",
+        "path": "_output/table1/monthly_portfolio_returns.csv",
+        "modified_at": "2026-12-06T20:03:06Z"
+      },
+      "content_hash": "sha256:10f073b9b464a7b10745f7ca934dd86c6e5053e8e57d40c88c9fe007f7e6d898",
+      "size_bytes": 731835,
+      "glimpse": "Rows: 11808\nColumns: 7\n$ month         <str> '1985-12', '1985-12', '1985-12', '1985-12', '1985-12'\n$ holding_month <str> '1986-01', '1986-01', '1986-01', '1986-01', '1986-01'\n$ signal        <str> 'bm12', 'bm12', 'bm12', 'bm12', 'bm12'\n$ metric        <str> 'nearby', 'nearby', 'nearby', 'nearby', 'spreading'\n$ portfolio     <str> 'Low4', 'Mid', 'High4', 'High4-Low4', 'Low4'\n$ value         <f64> -0.09707475050767156, -0.01937303646576416, -0.14207513238359987, -0.0450003818759283, -0.00017674077932078314\n$ n_eligible    <i64> 17, 17, 17, 17, 17\n\n",
+      "row_count": 11808,
+      "columns": [
+        {
+          "name": "month",
+          "dtype": "string"
+        },
+        {
+          "name": "holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "signal",
+          "dtype": "string"
+        },
+        {
+          "name": "metric",
+          "dtype": "string"
+        },
+        {
+          "name": "portfolio",
+          "dtype": "string"
+        },
+        {
+          "name": "value",
+          "dtype": "float64"
+        },
+        {
+          "name": "n_eligible",
+          "dtype": "int64"
+        }
+      ],
+      "date_col": "holding_month",
+      "providers": [
+        "WRDS / LSEG Datastream",
+        "Databento"
+      ],
+      "sources": [
+        "WRDS Datastream tr_ds_fut",
+        "Databento GLBX.MDP3"
+      ],
+      "docs": {
+        "path": "docs_src/site/table1_figure1_methodology.md",
+        "content_hash": "sha256:ca787d860a17059d885c738f68860e4fd1d6e8c834e7764b452c691498f010a0"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns#month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_monthly_returns",
+        "part": "month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns",
+      "column": "month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns#signal",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_monthly_returns",
+        "part": "signal"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns",
+      "column": "signal",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns#metric",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_monthly_returns",
+        "part": "metric"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns",
+      "column": "metric",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns#portfolio",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_monthly_returns",
+        "part": "portfolio"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns",
+      "column": "portfolio",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns#value",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_monthly_returns",
+        "part": "value"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns",
+      "column": "value",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns#n_eligible",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_monthly_returns",
+        "part": "n_eligible"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns",
+      "column": "n_eligible",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_statistics"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Table 1 portfolio statistics",
+      "description": "Annualized returns, t statistics and Sharpe ratios for the Table 1 portfolios.",
+      "location": {
+        "kind": "file",
+        "path": "_output/table1/table1_statistics.csv",
+        "modified_at": "2026-12-06T20:03:07Z"
+      },
+      "content_hash": "sha256:f8365d0bd893c404b45d40d3f04c784958163370b74fdeed999233498efb19cc",
+      "size_bytes": 19190,
+      "glimpse": "Rows: 144\nColumns: 11\n$ metric              <str> 'nearby', 'nearby', 'nearby', 'nearby', 'spreading'\n$ signal              <str> 'bm12', 'bm12', 'bm12', 'bm12', 'bm12'\n$ portfolio           <str> 'Low4', 'Mid', 'High4', 'High4-Low4', 'Low4'\n$ n_months            <i64> 338, 333, 338, 338, 338\n$ avg_ret             <f64> -3.142763109275198, 1.7207392063951792, 14.290702528842683, 17.43346563811788, -4.522261641903163\n$ t_stat              <f64> -1.061275524501933, 0.6640267810283865, 4.15291031900495, 4.385702263886566, -7.3378858128323134\n$ sharpe              <f64> -0.19996796242571707, 0.12605326572137737, 0.782500863777003, 0.8263640546377774, -1.3826212332497658\n$ t_hac1              <f64> -1.0840814639264909, 0.662999532568061, 4.1141974713539335, 4.57464027462443, -6.72070037280173\n$ first_holding_month <str> '1986-01', '1986-01', '1986-01', '1986-01', '1986-01'\n$ last_holding_month  <str> '2014-02', '2014-02', '2014-02', '2014-02', '2014-02'\n$ period              <str> 'historical', 'historical', 'historical', 'historical', 'historical'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 144,
+      "columns": [
+        {
+          "name": "metric",
+          "dtype": "string"
+        },
+        {
+          "name": "signal",
+          "dtype": "string"
+        },
+        {
+          "name": "portfolio",
+          "dtype": "string"
+        },
+        {
+          "name": "n_months",
+          "dtype": "int64"
+        },
+        {
+          "name": "avg_ret",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_stat",
+          "dtype": "float64"
+        },
+        {
+          "name": "sharpe",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_hac1",
+          "dtype": "float64"
+        },
+        {
+          "name": "first_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "last_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "period",
+          "dtype": "string"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream",
+        "Databento"
+      ],
+      "sources": [
+        "Shared Table 1 portfolio construction; WRDS Datastream and Databento"
+      ],
+      "docs": {
+        "path": "docs_src/site/table1_figure1_methodology.md",
+        "content_hash": "sha256:ca787d860a17059d885c738f68860e4fd1d6e8c834e7764b452c691498f010a0"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_statistics#metric",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_statistics",
+        "part": "metric"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+      "column": "metric",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_statistics#signal",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_statistics",
+        "part": "signal"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+      "column": "signal",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_statistics#portfolio",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_statistics",
+        "part": "portfolio"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+      "column": "portfolio",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_statistics#n_months",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_statistics",
+        "part": "n_months"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+      "column": "n_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_statistics#avg_ret",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_statistics",
+        "part": "avg_ret"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+      "column": "avg_ret",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_statistics#t_stat",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_statistics",
+        "part": "t_stat"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+      "column": "t_stat",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_statistics#sharpe",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_statistics",
+        "part": "sharpe"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+      "column": "sharpe",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_statistics#t_hac1",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_statistics",
+        "part": "t_hac1"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+      "column": "t_hac1",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_statistics#first_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_statistics",
+        "part": "first_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+      "column": "first_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_statistics#last_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_statistics",
+        "part": "last_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+      "column": "last_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table1_statistics#period",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table1_statistics",
+        "part": "period"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table1_statistics",
+      "column": "period",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Table 2 pooled regression statistics",
+      "description": "Coefficients, month-clustered t statistics, LSDV R2 and sample counts for Equation (5) and the Panel C decompositions.",
+      "location": {
+        "kind": "file",
+        "path": "_output/table2/table2_statistics.csv",
+        "modified_at": "2026-12-06T20:27:16Z"
+      },
+      "content_hash": "sha256:d95320d31f8e94d9220b9e33d3bf4385be1b69d35baaed50e668d168bbed77e5",
+      "size_bytes": 3882,
+      "glimpse": "Rows: 26\nColumns: 15\n$ panel                <str> 'A', 'A', 'A', 'A', 'A'\n$ outcome              <str> 'nearby', 'nearby', 'nearby', 'nearby', 'nearby'\n$ model                <str> '(1)', '(2)', '(3)', '(4)', '(5)'\n$ regressor            <str> 'basis_momentum', 'basis_momentum', 'basis_momentum', 'basis_momentum', 'basis'\n$ coef                 <f64> 9.00561560609525, 9.042222646143525, 8.37855084905827, 8.25599677959047, 5.84551667926414\n$ t_stat               <f64> 4.421417808170395, 4.593197305198803, 3.8977645997870667, 4.0690813391363525, 1.4895316276942046\n$ effect_1sd           <f64> 0.630719491865387, 0.6332833114539466, 0.5868022315442414, 0.5782190048330715, 0.1825285056789858\n$ r2                   <f64> 0.006593512264844947, 0.2078584733807467, 0.00985177604434129, 0.21115653352192865, 0.2054287692757263\n$ time_fe             <bool> False, True, False, True, True\n$ commodity_fe        <bool> False, False, True, True, True\n$ n_obs                <i64> 6952, 6952, 6952, 6952, 7052\n$ n_months             <i64> 338, 338, 338, 338, 338\n$ n_commodities        <i64> 21, 21, 21, 21, 21\n$ first_holding_month  <str> '1986-01', '1986-01', '1986-01', '1986-01', '1986-01'\n$ last_holding_month   <str> '2014-02', '2014-02', '2014-02', '2014-02', '2014-02'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 26,
+      "columns": [
+        {
+          "name": "panel",
+          "dtype": "string"
+        },
+        {
+          "name": "outcome",
+          "dtype": "string"
+        },
+        {
+          "name": "model",
+          "dtype": "string"
+        },
+        {
+          "name": "regressor",
+          "dtype": "string"
+        },
+        {
+          "name": "coef",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_stat",
+          "dtype": "float64"
+        },
+        {
+          "name": "effect_1sd",
+          "dtype": "float64"
+        },
+        {
+          "name": "r2",
+          "dtype": "float64"
+        },
+        {
+          "name": "time_fe",
+          "dtype": "boolean"
+        },
+        {
+          "name": "commodity_fe",
+          "dtype": "boolean"
+        },
+        {
+          "name": "n_obs",
+          "dtype": "int64"
+        },
+        {
+          "name": "n_months",
+          "dtype": "int64"
+        },
+        {
+          "name": "n_commodities",
+          "dtype": "int64"
+        },
+        {
+          "name": "first_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "last_holding_month",
+          "dtype": "string"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream"
+      ],
+      "sources": [
+        "WRDS Datastream tr_ds_fut; the shared futures panel, returns and signals"
+      ],
+      "docs": {
+        "path": "docs_src/site/table2_table9_methodology.md",
+        "content_hash": "sha256:e9d13726abafde465d9fc2cc9dcc4a469578b994b3c45e3e721f39b7b77d28f0"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#panel",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "panel"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "panel",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#outcome",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "outcome"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "outcome",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#model",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "model"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "model",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#regressor",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "regressor"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "regressor",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#coef",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "coef"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "coef",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#t_stat",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "t_stat"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "t_stat",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#effect_1sd",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "effect_1sd"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "effect_1sd",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#r2",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "r2"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "r2",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#time_fe",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "time_fe"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "time_fe",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#commodity_fe",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "commodity_fe"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "commodity_fe",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#n_obs",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "n_obs"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "n_obs",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#n_months",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "n_months"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "n_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#n_commodities",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "n_commodities"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "n_commodities",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#first_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "first_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "first_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions#last_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table2_pooled_regressions",
+        "part": "last_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions",
+      "column": "last_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table4_statistics",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table4_statistics"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Table 4 maturity statistics",
+      "description": "Annualized mean returns, t statistics, Sharpe ratios, and actual sample counts.",
+      "location": {
+        "kind": "file",
+        "path": "_output/table4/table4_main_statistics.csv",
+        "modified_at": "2026-12-06T20:27:19Z"
+      },
+      "content_hash": "sha256:8027841053153e17e7db222e9a3373ece3617635a04fd5b3b7e5cdd922987323",
+      "size_bytes": 1359,
+      "glimpse": "Rows: 12\nColumns: 9\n$ block               <str> 'bm12', 'bm12', 'bm12', 'bm12', 'bm23'\n$ metric              <str> 'R2', 'R2-R3', 'R3', 'R3-R4', 'R2'\n$ n_months            <i64> 338, 338, 338, 332, 338\n$ avg_ret             <f64> 13.053675674697523, 1.9635121233777224, 11.0901635513198, 0.773906588617674, 15.9133138330691\n$ t_stat              <f64> 3.578788309296794, 3.125375828202965, 3.2688672833084835, 1.303669578859938, 4.719967593110226\n$ sharpe              <f64> 0.674323481170373, 0.588890464117357, 0.615927452383357, 0.2478501080383728, 0.889347092737885\n$ t_hac1              <f64> 3.69408093369864, 3.199666766000282, 3.3716313572014487, 1.2988370757466046, 4.54612271441365\n$ first_holding_month <str> '1986-01', '1986-01', '1986-01', '1986-01', '1986-01'\n$ last_holding_month  <str> '2014-02', '2014-02', '2014-02', '2014-02', '2014-02'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 12,
+      "columns": [
+        {
+          "name": "block",
+          "dtype": "string"
+        },
+        {
+          "name": "metric",
+          "dtype": "string"
+        },
+        {
+          "name": "n_months",
+          "dtype": "int64"
+        },
+        {
+          "name": "avg_ret",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_stat",
+          "dtype": "float64"
+        },
+        {
+          "name": "sharpe",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_hac1",
+          "dtype": "float64"
+        },
+        {
+          "name": "first_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "last_holding_month",
+          "dtype": "string"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream"
+      ],
+      "sources": [
+        "WRDS Datastream tr_ds_fut; authors' table targets supplied with the assignment"
+      ],
+      "docs": {
+        "path": "docs_src/site/table4_table5_methodology.md",
+        "content_hash": "sha256:7b9a02ae46509bddc898f5b54510fc4e286ec613c4679ea6c57d4d46693fbf83"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table4_statistics#block",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table4_statistics",
+        "part": "block"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table4_statistics",
+      "column": "block",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table4_statistics#metric",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table4_statistics",
+        "part": "metric"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table4_statistics",
+      "column": "metric",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table4_statistics#n_months",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table4_statistics",
+        "part": "n_months"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table4_statistics",
+      "column": "n_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table4_statistics#avg_ret",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table4_statistics",
+        "part": "avg_ret"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table4_statistics",
+      "column": "avg_ret",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table4_statistics#t_stat",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table4_statistics",
+        "part": "t_stat"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table4_statistics",
+      "column": "t_stat",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table4_statistics#sharpe",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table4_statistics",
+        "part": "sharpe"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table4_statistics",
+      "column": "sharpe",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table4_statistics#t_hac1",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table4_statistics",
+        "part": "t_hac1"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table4_statistics",
+      "column": "t_hac1",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table4_statistics#first_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table4_statistics",
+        "part": "first_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table4_statistics",
+      "column": "first_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table4_statistics#last_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table4_statistics",
+        "part": "last_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table4_statistics",
+      "column": "last_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table5_statistics",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table5_statistics"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Table 5 spot and roll statistics",
+      "description": "Commodity-level multiplicative decomposition aggregated into equal-weight portfolios.",
+      "location": {
+        "kind": "file",
+        "path": "_output/table5/table5_statistics.csv",
+        "modified_at": "2026-12-06T20:27:24Z"
+      },
+      "content_hash": "sha256:c8c147d7fcc0ed032a50ec31c4f2480d9f7217438f1c5c2f33518d446445314e",
+      "size_bytes": 2924,
+      "glimpse": "Rows: 24\nColumns: 10\n$ signal              <str> 'bm12', 'bm12', 'bm12', 'bm12', 'bm12'\n$ portfolio           <str> 'Low4', 'Mid', 'High4', 'High4-Low4', 'Low4'\n$ metric              <str> 'futures', 'futures', 'futures', 'futures', 'spot'\n$ n_months            <i64> 328, 328, 328, 328, 328\n$ avg_ret             <f64> -2.47652404925012, 2.318404751679865, 15.569620504149967, 18.046144553400083, 9.05611154875964\n$ t_stat              <f64> -0.821310083794833, 0.9014877791897924, 4.46053411472858, 4.42640519914964, 2.7758410211238953\n$ sharpe              <f64> -0.1570944550895053, 0.17243028453677886, 0.853179803812661, 0.8466518632680895, 0.530943478270366\n$ t_hac1              <f64> -0.844509404762853, 0.9317160032673116, 4.515267006733183, 4.610124899475843, 2.8666891029975665\n$ first_holding_month <str> '1986-01', '1986-01', '1986-01', '1986-01', '1986-01'\n$ last_holding_month  <str> '2014-02', '2014-02', '2014-02', '2014-02', '2014-02'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 24,
+      "columns": [
+        {
+          "name": "signal",
+          "dtype": "string"
+        },
+        {
+          "name": "portfolio",
+          "dtype": "string"
+        },
+        {
+          "name": "metric",
+          "dtype": "string"
+        },
+        {
+          "name": "n_months",
+          "dtype": "int64"
+        },
+        {
+          "name": "avg_ret",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_stat",
+          "dtype": "float64"
+        },
+        {
+          "name": "sharpe",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_hac1",
+          "dtype": "float64"
+        },
+        {
+          "name": "first_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "last_holding_month",
+          "dtype": "string"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream"
+      ],
+      "sources": [
+        "WRDS Datastream tr_ds_fut; the shared same-contract return pipeline"
+      ],
+      "docs": {
+        "path": "docs_src/site/table4_table5_methodology.md",
+        "content_hash": "sha256:7b9a02ae46509bddc898f5b54510fc4e286ec613c4679ea6c57d4d46693fbf83"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table5_statistics#signal",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table5_statistics",
+        "part": "signal"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table5_statistics",
+      "column": "signal",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table5_statistics#portfolio",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table5_statistics",
+        "part": "portfolio"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table5_statistics",
+      "column": "portfolio",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table5_statistics#metric",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table5_statistics",
+        "part": "metric"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table5_statistics",
+      "column": "metric",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table5_statistics#n_months",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table5_statistics",
+        "part": "n_months"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table5_statistics",
+      "column": "n_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table5_statistics#avg_ret",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table5_statistics",
+        "part": "avg_ret"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table5_statistics",
+      "column": "avg_ret",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table5_statistics#t_stat",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table5_statistics",
+        "part": "t_stat"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table5_statistics",
+      "column": "t_stat",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table5_statistics#sharpe",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table5_statistics",
+        "part": "sharpe"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table5_statistics",
+      "column": "sharpe",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table5_statistics#t_hac1",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table5_statistics",
+        "part": "t_hac1"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table5_statistics",
+      "column": "t_hac1",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table5_statistics#first_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table5_statistics",
+        "part": "first_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table5_statistics",
+      "column": "first_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table5_statistics#last_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table5_statistics",
+        "part": "last_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table5_statistics",
+      "column": "last_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_factor_returns"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Monthly commodity factor returns",
+      "description": "Basis-momentum, basis, momentum and average commodity factors (High4-minus-Low4 and spreading legs).",
+      "location": {
+        "kind": "file",
+        "path": "_output/table9/factors_monthly.csv",
+        "modified_at": "2026-12-06T20:27:26Z"
+      },
+      "content_hash": "sha256:6efeb8f1035f00fbc389e508a8e6b52c77643853a773d5d8ac23014ea8408f6c",
+      "size_bytes": 56666,
+      "glimpse": "Rows: 338\nColumns: 10\n$ month           <str> '1985-12', '1986-01', '1986-02', '1986-03', '1986-04'\n$ holding_month   <str> '1986-01', '1986-02', '1986-03', '1986-04', '1986-05'\n$ n_sort_universe <i64> 17, 17, 17, 18, 18\n$ bm_nb           <f64> -0.0450003818759283, -0.07869211932799236, 0.05165271729191, 0.17846020970608326, 0.06170740007258732\n$ bm_spr          <f64> -0.00870454821414585, -0.00717468278480049, 0.04707495690336444, 0.0320805484979325, -0.0038894448972233153\n$ basis_nb        <f64> 0.09038779700366836, 0.03470204765369003, 0.0065742723975896755, 0.03351326022805165, -0.10531391462779827\n$ basis_spr_high4 <f64> 0.0010252680667429681, 0.0009532526608888037, -0.003154423335546136, -0.005357484615696295, -0.0010711916612158867\n$ basis_spr_low4  <f64> 0.0005607907747161023, 0.01776172521962749, 0.010948027560628737, 0.00933300220513764, 0.05236007607130963\n$ mom_nb          <f64> -0.056897740475502, 0.01695854610164302, 0.006416511045981815, -0.16046561674119378, -0.10538955988064674\n$ avg_nb          <f64> -0.0697543627519051, -0.05166049296683104, -0.020137866744408428, 0.0420142884739218, -0.02923169212614395\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 338,
+      "columns": [
+        {
+          "name": "month",
+          "dtype": "string"
+        },
+        {
+          "name": "holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "n_sort_universe",
+          "dtype": "int64"
+        },
+        {
+          "name": "bm_nb",
+          "dtype": "float64"
+        },
+        {
+          "name": "bm_spr",
+          "dtype": "float64"
+        },
+        {
+          "name": "basis_nb",
+          "dtype": "float64"
+        },
+        {
+          "name": "basis_spr_high4",
+          "dtype": "float64"
+        },
+        {
+          "name": "basis_spr_low4",
+          "dtype": "float64"
+        },
+        {
+          "name": "mom_nb",
+          "dtype": "float64"
+        },
+        {
+          "name": "avg_nb",
+          "dtype": "float64"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream"
+      ],
+      "sources": [
+        "WRDS Datastream tr_ds_fut; the shared High4/Low4 portfolio rules"
+      ],
+      "docs": {
+        "path": "docs_src/site/table2_table9_methodology.md",
+        "content_hash": "sha256:e9d13726abafde465d9fc2cc9dcc4a469578b994b3c45e3e721f39b7b77d28f0"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns#month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_factor_returns",
+        "part": "month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns",
+      "column": "month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns#holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_factor_returns",
+        "part": "holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns",
+      "column": "holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns#n_sort_universe",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_factor_returns",
+        "part": "n_sort_universe"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns",
+      "column": "n_sort_universe",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns#bm_nb",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_factor_returns",
+        "part": "bm_nb"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns",
+      "column": "bm_nb",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns#bm_spr",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_factor_returns",
+        "part": "bm_spr"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns",
+      "column": "bm_spr",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns#basis_nb",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_factor_returns",
+        "part": "basis_nb"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns",
+      "column": "basis_nb",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns#basis_spr_high4",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_factor_returns",
+        "part": "basis_spr_high4"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns",
+      "column": "basis_spr_high4",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns#basis_spr_low4",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_factor_returns",
+        "part": "basis_spr_low4"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns",
+      "column": "basis_spr_low4",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns#mom_nb",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_factor_returns",
+        "part": "mom_nb"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns",
+      "column": "mom_nb",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns#avg_nb",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_factor_returns",
+        "part": "avg_nb"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_factor_returns",
+      "column": "avg_nb",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Table 9 spanning regressions",
+      "description": "Annualized alphas, Newey-West(1) t statistics and betas of the basis-momentum factors on two benchmark models.",
+      "location": {
+        "kind": "file",
+        "path": "_output/table9/table9_spanning_statistics.csv",
+        "modified_at": "2026-12-06T20:27:26Z"
+      },
+      "content_hash": "sha256:3eea86112abf8fd43a1b22091bca8535e4c412b0433275abb285d7cb28699218",
+      "size_bytes": 1167,
+      "glimpse": "Rows: 4\nColumns: 18\n$ model                <str> 'Szymanowska et al. (2014)', 'Szymanowska et al. (2014)', 'Bakshi, Gao and Rossi (2017)', 'Bakshi, Gao and Rossi (2017)'\n$ test_asset           <str> 'bm_nb', 'bm_spr', 'bm_nb', 'bm_spr'\n$ alpha                <f64> 14.724300722494583, 5.72605967233248, 13.833392332214839, 4.97449002898311\n$ t_alpha              <f64> 3.7379133302661045, 6.46155510067953, 4.048189923804335, 5.701141629369236\n$ r2                   <f64> 0.15924863690293534, 0.10468868590495917, 0.17473929191465687, 0.04973524998754164\n$ n_months             <i64> 337, 337, 337, 337\n$ first_holding_month  <str> '1986-01', '1986-01', '1986-01', '1986-01'\n$ last_holding_month   <str> '2014-02', '2014-02', '2014-02', '2014-02'\n$ beta_basis_nb        <f64> -0.3788963880034024, -0.013720908921118411, -0.37167212463559457, -0.045856052768492826\n$ t_basis_nb           <f64> -4.631480473895158, -1.0542920978427663, -5.13962327179036, -2.707161160462314\n$ beta_basis_spr_high4 <f64> -0.433106273818204, -0.446786850885395, null, null\n$ t_basis_spr_high4    <f64> -0.8149788078854674, -4.004810329484798, null, null\n$ beta_basis_spr_low4  <f64> -0.047321263811902256, 0.19380686508078834, null, null\n$ t_basis_spr_low4     <f64> -0.145737711741449, 1.503749744288504, null, null\n$ beta_avg_nb          <f64> null, null, 0.201437023340595, 0.012869546645911794\n$ t_avg_nb             <f64> null, null, 2.160715919070501, 0.6913770212599724\n$ beta_mom_nb          <f64> null, null, 0.04917186150245204, 0.00700030953489777\n$ t_mom_nb             <f64> null, null, 0.890714973371997, 0.5856007324304907\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 4,
+      "columns": [
+        {
+          "name": "model",
+          "dtype": "string"
+        },
+        {
+          "name": "test_asset",
+          "dtype": "string"
+        },
+        {
+          "name": "alpha",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_alpha",
+          "dtype": "float64"
+        },
+        {
+          "name": "r2",
+          "dtype": "float64"
+        },
+        {
+          "name": "n_months",
+          "dtype": "int64"
+        },
+        {
+          "name": "first_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "last_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "beta_basis_nb",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_basis_nb",
+          "dtype": "float64"
+        },
+        {
+          "name": "beta_basis_spr_high4",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_basis_spr_high4",
+          "dtype": "float64"
+        },
+        {
+          "name": "beta_basis_spr_low4",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_basis_spr_low4",
+          "dtype": "float64"
+        },
+        {
+          "name": "beta_avg_nb",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_avg_nb",
+          "dtype": "float64"
+        },
+        {
+          "name": "beta_mom_nb",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_mom_nb",
+          "dtype": "float64"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream"
+      ],
+      "sources": [
+        "WRDS Datastream tr_ds_fut; factors in factors_monthly.csv"
+      ],
+      "docs": {
+        "path": "docs_src/site/table2_table9_methodology.md",
+        "content_hash": "sha256:e9d13726abafde465d9fc2cc9dcc4a469578b994b3c45e3e721f39b7b77d28f0"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#model",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "model"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "model",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#test_asset",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "test_asset"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "test_asset",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#alpha",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "alpha"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "alpha",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#t_alpha",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "t_alpha"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "t_alpha",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#r2",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "r2"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "r2",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#n_months",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "n_months"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "n_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#first_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "first_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "first_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#last_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "last_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "last_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#beta_basis_nb",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "beta_basis_nb"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "beta_basis_nb",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#t_basis_nb",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "t_basis_nb"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "t_basis_nb",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#beta_basis_spr_high4",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "beta_basis_spr_high4"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "beta_basis_spr_high4",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#t_basis_spr_high4",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "t_basis_spr_high4"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "t_basis_spr_high4",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#beta_basis_spr_low4",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "beta_basis_spr_low4"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "beta_basis_spr_low4",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#t_basis_spr_low4",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "t_basis_spr_low4"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "t_basis_spr_low4",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#beta_avg_nb",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "beta_avg_nb"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "beta_avg_nb",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#t_avg_nb",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "t_avg_nb"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "t_avg_nb",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#beta_mom_nb",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "beta_mom_nb"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "beta_mom_nb",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics#t_mom_nb",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "table9_spanning_statistics",
+        "part": "t_mom_nb"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics",
+      "column": "t_mom_nb",
+      "declared": false
+    },
+    {
+      "kind": "Dataframe",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Extended sample portfolio statistics",
+      "description": "Strategy statistics for the historical, out-of-sample, pre-publication and post-publication windows.",
+      "location": {
+        "kind": "file",
+        "path": "_output/update/update_table.csv",
+        "modified_at": "2026-12-08T08:08:57Z"
+      },
+      "content_hash": "sha256:8af3b4fd5fa063413acdbc6a5dce419213aa1486f636ed511205082e2d848b54",
+      "size_bytes": 4475,
+      "glimpse": "Rows: 30\nColumns: 12\n$ window              <str> 'Paper sample', 'Paper sample', 'Paper sample', 'Paper sample', 'Paper sample'\n$ signal              <str> 'bm12', 'bm12', 'basis', 'basis', 'momentum'\n$ metric              <str> 'nearby', 'spreading', 'nearby', 'spreading', 'nearby'\n$ n_months            <i64> 337, 337, 336, 336, 336\n$ avg_ret             <f64> 17.6454357386794, 5.455087944331166, -6.38754131213947, 2.837976637031626, 14.352043004320265\n$ t_stat              <f64> 4.43218049584044, 6.050414802783174, -1.60293111895877, 3.1082286579710283, 2.9092222210475325\n$ sharpe              <f64> 0.8363597244262994, 1.1417231906213217, -0.3029255078236713, 0.5874000033510987, 0.549791321822482\n$ t_hac1              <f64> 4.634935891440643, 6.12034142643235, -1.6617364782211543, 3.093100983058004, 2.942167454766286\n$ first_holding_month <str> '1986-02', '1986-02', '1986-02', '1986-02', '1986-02'\n$ last_holding_month  <str> '2014-02', '2014-02', '2014-02', '2014-02', '2014-02'\n$ first_month         <str> '1986-02', '1986-02', '1986-02', '1986-02', '1986-02'\n$ last_month          <str> '2014-02', '2014-02', '2014-02', '2014-02', '2014-02'\n\n",
+      "last_dates": {
+        "min": "N/A",
+        "max": "N/A"
+      },
+      "row_count": 30,
+      "columns": [
+        {
+          "name": "window",
+          "dtype": "string"
+        },
+        {
+          "name": "signal",
+          "dtype": "string"
+        },
+        {
+          "name": "metric",
+          "dtype": "string"
+        },
+        {
+          "name": "n_months",
+          "dtype": "int64"
+        },
+        {
+          "name": "avg_ret",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_stat",
+          "dtype": "float64"
+        },
+        {
+          "name": "sharpe",
+          "dtype": "float64"
+        },
+        {
+          "name": "t_hac1",
+          "dtype": "float64"
+        },
+        {
+          "name": "first_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "last_holding_month",
+          "dtype": "string"
+        },
+        {
+          "name": "first_month",
+          "dtype": "string"
+        },
+        {
+          "name": "last_month",
+          "dtype": "string"
+        }
+      ],
+      "providers": [
+        "WRDS / LSEG Datastream",
+        "Databento"
+      ],
+      "sources": [
+        "Shared Table 1 portfolio returns; WRDS Datastream and Databento"
+      ],
+      "docs": {
+        "path": "docs_src/site/table1_figure1_methodology.md",
+        "content_hash": "sha256:ca787d860a17059d885c738f68860e4fd1d6e8c834e7764b452c691498f010a0"
+      }
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics#window",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics",
+        "part": "window"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "column": "window",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics#signal",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics",
+        "part": "signal"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "column": "signal",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics#metric",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics",
+        "part": "metric"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "column": "metric",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics#n_months",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics",
+        "part": "n_months"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "column": "n_months",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics#avg_ret",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics",
+        "part": "avg_ret"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "column": "avg_ret",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics#t_stat",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics",
+        "part": "t_stat"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "column": "t_stat",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics#sharpe",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics",
+        "part": "sharpe"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "column": "sharpe",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics#t_hac1",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics",
+        "part": "t_hac1"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "column": "t_hac1",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics#first_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics",
+        "part": "first_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "column": "first_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics#last_holding_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics",
+        "part": "last_holding_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "column": "last_holding_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics#first_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics",
+        "part": "first_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "column": "first_month",
+      "declared": false
+    },
+    {
+      "kind": "Series",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:update_statistics#last_month",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "dataframe",
+        "name": "update_statistics",
+        "part": "last_month"
+      },
+      "dataframe": "khammonds530-max/p09_boons_prado_2019:update_statistics",
+      "column": "last_month",
+      "declared": false
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:chart/data_coverage",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "chart",
+        "name": "data_coverage"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Historical commodity signal coverage",
+      "description": "Availability of the required portfolio formation signals across commodities and months.",
+      "location": {
+        "kind": "file",
+        "path": "_output/chartbook/data_coverage.html",
+        "modified_at": "2026-12-08T15:28:52Z"
+      },
+      "content_hash": "sha256:f5da0dee1c509127a9ea45b3e4cd536f6c199851794eb1a0ef14ae48ee890b48",
+      "size_bytes": 273910,
+      "inputs": [
+        "khammonds530-max/p09_boons_prado_2019:futures_coverage_data"
+      ],
+      "frequency": "Monthly",
+      "units": "Signal availability",
+      "docs": {
+        "text": "The linked dataframe contains the commodity-month observations\nunderlying the coverage figure. Gray squares indicate available\nfutures data and blue squares indicate that all three formation\nsignals are available.\n\nThe observations are derived from the shared signals dataset\nusing the same availability rule as plot_futures_coverage.py.\nAggregate coverage statistics are registered separately in\ncommodity_overview.\n",
+        "content_hash": "sha256:edfc514c260058985c130cb77d5570f141706059054155ff6f4a1e3a862fa05e"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:chart/data_validation",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "chart",
+        "name": "data_validation"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Datastream and Databento return reconciliation",
+      "description": "Matched first-nearby contract returns from the two data providers.",
+      "location": {
+        "kind": "file",
+        "path": "_output/chartbook/data_validation.html",
+        "modified_at": "2026-12-08T15:28:52Z"
+      },
+      "content_hash": "sha256:424f0d700913729d8e091b6d662dc4e7df55b411a656308e28c6c7fa327b9472",
+      "size_bytes": 122103,
+      "inputs": [
+        "khammonds530-max/p09_boons_prado_2019:databento_matched_returns"
+      ],
+      "frequency": "Monthly",
+      "units": "Monthly returns (%)",
+      "docs": {
+        "text": "The linked dataframe contains the matched commodity-month\nreturn pairs underlying the validation scatterplot.\n\nThe observations are reconstructed using the functions in\nvalidate_databento.py, restricted to matching contracts and\nnonmissing return differences.\n\nReturns are stored as decimals and displayed as percentages\nin the figure. Commodity-level summary statistics remain\navailable separately in databento_validation.\n",
+        "content_hash": "sha256:b0802ef2bb634666a56190d27ebaa4f389932fa594f024f578b52819806140e6"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:chart/drawdown_attribution",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "chart",
+        "name": "drawdown_attribution"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Worst drawdown: commodity-level contributions",
+      "description": "Signed additive contributions from commodities held long or short during the worst nearby drawdown since the original sample.",
+      "location": {
+        "kind": "file",
+        "path": "_output/chartbook/drawdown_attribution.html",
+        "modified_at": "2026-12-08T15:28:52Z"
+      },
+      "content_hash": "sha256:a16d4dff005481f7de4d428bc9d941ad820d8568dd7d7505cb26fd24b9f26843",
+      "size_bytes": 4569993,
+      "inputs": [
+        "khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions"
+      ],
+      "units": "Summed return contributions (percentage points)",
+      "docs": {
+        "text": "Contributions are summed monthly return contributions, not compounded wealth attribution. Hover to see months held.",
+        "content_hash": "sha256:d2d61b47ae0039e77621fd9184d6875bb1714e7328ee78709f7c95f457abbbe1"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:chart/historical_figure1",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "chart",
+        "name": "historical_figure1"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Original Figure 1 replication",
+      "description": "Historical cumulative returns for nearby and spreading strategies.",
+      "location": {
+        "kind": "file",
+        "path": "_output/chartbook/historical_figure1.html",
+        "modified_at": "2026-12-08T15:28:52Z"
+      },
+      "content_hash": "sha256:609d9dba4916660e451965850da9b60a5e3b47a88a757c545c5ffef3547885b6",
+      "size_bytes": 401235,
+      "inputs": [
+        "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns"
+      ],
+      "frequency": "Monthly",
+      "units": "Cumulative log returns",
+      "docs": {
+        "text": "The original report figure, using its historical sample and reversed-basis convention.",
+        "content_hash": "sha256:68763fcccddb05fc00311a97a3818695be2a927ed2871d57cb207612d18e19cd"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:chart/monitor_performance",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "chart",
+        "name": "monitor_performance"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Basis-Momentum Monitor: performance and significance",
+      "description": "Cumulative returns and rolling t statistics for nearby and spreading basis-momentum portfolios.",
+      "location": {
+        "kind": "file",
+        "path": "_output/chartbook/monitor_performance.html",
+        "modified_at": "2026-12-08T15:28:52Z"
+      },
+      "content_hash": "sha256:a624f90c16cd29f24414a256e974ede613e403673a7b6ecf93de77af93cfc1a0",
+      "size_bytes": 4647266,
+      "inputs": [
+        "khammonds530-max/p09_boons_prado_2019:extension_monitor_long_short"
+      ],
+      "frequency": "Monthly",
+      "units": "Cumulative log return; t statistic",
+      "docs": {
+        "text": "Toggle nearby and spreading with the legend and explore dates using the slider. Rolling statistics come from the separately registered extension_monitor_rolling dataframe. Vertical dashed lines indicate the original sample end and publication.",
+        "content_hash": "sha256:43a0abefc1fe2a01ade4aef5a4279e211cd06c87986d6bf2d66bb0af4d99f84b"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:chart/robustness",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "chart",
+        "name": "robustness"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Robustness to commodity and sector exclusions",
+      "description": "Change in annualized basis-momentum return relative to the matching all-commodity baseline.",
+      "location": {
+        "kind": "file",
+        "path": "_output/chartbook/robustness.html",
+        "modified_at": "2026-12-08T15:28:52Z"
+      },
+      "content_hash": "sha256:42ede74c6a1de427948e325ebc17a088daaeea136d905fe2e190bb6f53e8edaf",
+      "size_bytes": 4581659,
+      "inputs": [
+        "khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions"
+      ],
+      "units": "Annualized return difference (percentage points)",
+      "docs": {
+        "text": "Choose the sample period and return type. Positive differences mean the excluded portfolio earned a higher annualized mean than its baseline; hover for absolute returns and inference statistics.",
+        "content_hash": "sha256:baba3c0cbb20cd3eb4ca4befd452bd8e6a912bbb18050dd952e4b5b055e07b5f"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:chart/trading_costs",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "chart",
+        "name": "trading_costs"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Trading cost sensitivity",
+      "description": "Annualized net returns at different one-way trading costs, including contract roll turnover.",
+      "location": {
+        "kind": "file",
+        "path": "_output/chartbook/trading_costs.html",
+        "modified_at": "2026-12-08T15:28:52Z"
+      },
+      "content_hash": "sha256:c216de6f27e96f8c9e6979b5fc2dba5435153bf1dd4263a9a905fffedb789f2e",
+      "size_bytes": 4572638,
+      "inputs": [
+        "khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns"
+      ],
+      "units": "Annualized return (%); cost (bps)",
+      "docs": {
+        "text": "Select the sample period. Hover for Sharpe ratios, t statistics and break-even cost estimates. Costs are per unit of notional traded, not per month.",
+        "content_hash": "sha256:267f0933b700893856d6598e340b228b1bf0b8fd6099692a127f04ee1db35bb2"
+      }
+    },
+    {
+      "kind": "Chart",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:chart/update_interactive",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "chart",
+        "name": "update_interactive"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Basis-Momentum: Interactive Strategy Performance",
+      "description": "Cumulative nearby and spreading returns from 1986 through the latest available data.",
+      "location": {
+        "kind": "file",
+        "path": "_output/update/update_interactive.html",
+        "modified_at": "2026-12-08T15:28:51Z"
+      },
+      "content_hash": "sha256:ccac8088b1f30ae5ce69fb68ae9b772bbff1ec469114dc8deb57c229d547b747",
+      "size_bytes": 4712318,
+      "inputs": [
+        "khammonds530-max/p09_boons_prado_2019:table1_monthly_returns"
+      ],
+      "frequency": "Monthly",
+      "units": "Cumulative log returns",
+      "docs": {
+        "text": "Compare basis-momentum, momentum, and reversed basis\nstrategies using interactive charts.\n\nUse the date slider to explore different historical\nperiods, hover over the lines to inspect returns,\nand click the legend to toggle individual strategies.\n\nThe dashed lines mark the end of the paper's original\nsample and its publication date.\n",
+        "content_hash": "sha256:e4bef87b2c4148fa9724374bc6d4afb69f8b26a376d2b267c4286ed11758e611"
+      }
+    },
+    {
+      "kind": "Notebook",
+      "version": "chartbook/v1",
+      "id": "khammonds530-max/p09_boons_prado_2019:notebook/table4_table5",
+      "ref": {
+        "scope": "khammonds530-max",
+        "pipeline": "p09_boons_prado_2019",
+        "kind": "notebook",
+        "name": "table4_table5"
+      },
+      "pipeline": "khammonds530-max/p09_boons_prado_2019",
+      "name": "Tables 4 and 5: maturity and spot/roll analysis",
+      "description": "WRDS replication of course Tables 4 and 5, with sample diagnostics.",
+      "location": {
+        "kind": "file",
+        "path": "_output/table4_table5_tour.ipynb",
+        "modified_at": "2026-12-06T22:01:06Z"
+      },
+      "content_hash": "sha256:fcb48eb49829ef2a15065d5bd38560470a33b386b5d629d725a6895633f369c7",
+      "size_bytes": 47467
+    }
+  ]
+}

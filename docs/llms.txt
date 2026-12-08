@@ -1,0 +1,45 @@
+# p09_boons_prado_2019
+
+> A ChartBook pipeline, `khammonds530-max/p09_boons_prado_2019`.
+
+What it says of itself: “Replication of Boons and Prado (2019) - Basis-Momentum.”
+
+Each line links a page of this site, relative to this file, then gives the record's ID and, in quotation marks, what its owner wrote of it. Every record, with its fields, inputs and content hashes, is in [index.json](index.json).
+
+An ID is `pipeline:name` for a dataframe, `pipeline:chart/name` for a chart, `pipeline:model/name` for a model and `pipeline:file/name` for files. Inside that pipeline, an asset is named without the pipeline (`chartbook path name`, `chartbook path model/name`, `data.load("name")`, `assets.files("file/name")`); in another pipeline that declares it in `[dependencies]` and has pinned it, by the dependency's key, a colon and the name. Through a catalog that lists it: `data.load(pipeline="pipeline", dataframe="name", catalog_path="...")`.
+
+## Pipelines
+
+- [p09_boons_prado_2019](index.html): `khammonds530-max/p09_boons_prado_2019`. “Replication of Boons and Prado (2019) - Basis-Momentum.”
+
+## Dataframes
+
+- [Commodity data coverage summary](cb/dataframes/khammonds530-max--p09_boons_prado_2019/commodity_overview.html): `khammonds530-max/p09_boons_prado_2019:commodity_overview`. “Commodity-level coverage and availability diagnostics.”
+- [Matched first-nearby returns by data provider](cb/dataframes/khammonds530-max--p09_boons_prado_2019/databento_matched_returns.html): `khammonds530-max/p09_boons_prado_2019:databento_matched_returns`. “Matched commodity-month return pairs underlying the validation scatterplot.”
+- [Datastream–Databento reconciliation](cb/dataframes/khammonds530-max--p09_boons_prado_2019/databento_validation.html): `khammonds530-max/p09_boons_prado_2019:databento_validation`. “Commodity-level matched-contract return validation statistics.”
+- [Basis-Momentum Monitor: who caused the worst drawdown](cb/dataframes/khammonds530-max--p09_boons_prado_2019/extension_case_study_contributions.html): `khammonds530-max/p09_boons_prado_2019:extension_case_study_contributions`. “Each commodity's summed contribution to nearby BM High4-Low4 over its worst drawdown since the paper's sample, by long and short leg.”
+- [Basis-Momentum Monitor: returns after trading costs](cb/dataframes/khammonds530-max--p09_boons_prado_2019/extension_costs_net_returns.html): `khammonds530-max/p09_boons_prado_2019:extension_costs_net_returns`. “BM High4-Low4 net returns for a grid of costs per unit traded, with turnover (including contract rolls) and break-even costs.”
+- [Monthly basis-momentum monitor returns](cb/dataframes/khammonds530-max--p09_boons_prado_2019/extension_monitor_long_short.html): `khammonds530-max/p09_boons_prado_2019:extension_monitor_long_short`. “High4-minus-Low4 nearby and spreading monthly returns.”
+- [Rolling monitor statistics](cb/dataframes/khammonds530-max--p09_boons_prado_2019/extension_monitor_rolling.html): `khammonds530-max/p09_boons_prado_2019:extension_monitor_rolling`. “Rolling annualized return, t statistic and observation count.”
+- [Basis-Momentum Monitor: positions and tracking](cb/dataframes/khammonds530-max--p09_boons_prado_2019/extension_monitor_tracking.html): `khammonds530-max/p09_boons_prado_2019:extension_monitor_tracking`. “BM, basis and momentum portfolio statistics in the paper sample, since the paper's sample, since publication and over the last 36 and 12 months.”
+- [Basis-Momentum Monitor: robustness to dropping commodities](cb/dataframes/khammonds530-max--p09_boons_prado_2019/extension_robustness_exclusions.html): `khammonds530-max/p09_boons_prado_2019:extension_robustness_exclusions`. “BM High4-Low4 statistics after dropping each commodity, each sector, or the five markets with the lowest total open interest.”
+- [Monthly commodity signal coverage](cb/dataframes/khammonds530-max--p09_boons_prado_2019/futures_coverage_data.html): `khammonds530-max/p09_boons_prado_2019:futures_coverage_data`. “Commodity-month observations underlying the historical coverage figure, including whether all three portfolio formation signals are available.”
+- [Monthly Commodity Portfolio Returns](cb/dataframes/khammonds530-max--p09_boons_prado_2019/table1_monthly_returns.html): `khammonds530-max/p09_boons_prado_2019:table1_monthly_returns`. “Monthly returns for portfolios sorted on basis-momentum, basis, and momentum.”
+- [Table 1 portfolio statistics](cb/dataframes/khammonds530-max--p09_boons_prado_2019/table1_statistics.html): `khammonds530-max/p09_boons_prado_2019:table1_statistics`. “Annualized returns, t statistics and Sharpe ratios for the Table 1 portfolios.”
+- [Table 2 pooled regression statistics](cb/dataframes/khammonds530-max--p09_boons_prado_2019/table2_pooled_regressions.html): `khammonds530-max/p09_boons_prado_2019:table2_pooled_regressions`. “Coefficients, month-clustered t statistics, LSDV R2 and sample counts for Equation (5) and the Panel C decompositions.”
+- [Table 4 maturity statistics](cb/dataframes/khammonds530-max--p09_boons_prado_2019/table4_statistics.html): `khammonds530-max/p09_boons_prado_2019:table4_statistics`. “Annualized mean returns, t statistics, Sharpe ratios, and actual sample counts.”
+- [Table 5 spot and roll statistics](cb/dataframes/khammonds530-max--p09_boons_prado_2019/table5_statistics.html): `khammonds530-max/p09_boons_prado_2019:table5_statistics`. “Commodity-level multiplicative decomposition aggregated into equal-weight portfolios.”
+- [Monthly commodity factor returns](cb/dataframes/khammonds530-max--p09_boons_prado_2019/table9_factor_returns.html): `khammonds530-max/p09_boons_prado_2019:table9_factor_returns`. “Basis-momentum, basis, momentum and average commodity factors (High4-minus-Low4 and spreading legs).”
+- [Table 9 spanning regressions](cb/dataframes/khammonds530-max--p09_boons_prado_2019/table9_spanning_statistics.html): `khammonds530-max/p09_boons_prado_2019:table9_spanning_statistics`. “Annualized alphas, Newey-West(1) t statistics and betas of the basis-momentum factors on two benchmark models.”
+- [Extended sample portfolio statistics](cb/dataframes/khammonds530-max--p09_boons_prado_2019/update_statistics.html): `khammonds530-max/p09_boons_prado_2019:update_statistics`. “Strategy statistics for the historical, out-of-sample, pre-publication and post-publication windows.”
+
+## Charts
+
+- [Historical commodity signal coverage](cb/charts/khammonds530-max--p09_boons_prado_2019.data_coverage.html): `khammonds530-max/p09_boons_prado_2019:chart/data_coverage`. “Availability of the required portfolio formation signals across commodities and months.”
+- [Datastream and Databento return reconciliation](cb/charts/khammonds530-max--p09_boons_prado_2019.data_validation.html): `khammonds530-max/p09_boons_prado_2019:chart/data_validation`. “Matched first-nearby contract returns from the two data providers.”
+- [Worst drawdown: commodity-level contributions](cb/charts/khammonds530-max--p09_boons_prado_2019.drawdown_attribution.html): `khammonds530-max/p09_boons_prado_2019:chart/drawdown_attribution`. “Signed additive contributions from commodities held long or short during the worst nearby drawdown since the original sample.”
+- [Original Figure 1 replication](cb/charts/khammonds530-max--p09_boons_prado_2019.historical_figure1.html): `khammonds530-max/p09_boons_prado_2019:chart/historical_figure1`. “Historical cumulative returns for nearby and spreading strategies.”
+- [Basis-Momentum Monitor: performance and significance](cb/charts/khammonds530-max--p09_boons_prado_2019.monitor_performance.html): `khammonds530-max/p09_boons_prado_2019:chart/monitor_performance`. “Cumulative returns and rolling t statistics for nearby and spreading basis-momentum portfolios.”
+- [Robustness to commodity and sector exclusions](cb/charts/khammonds530-max--p09_boons_prado_2019.robustness.html): `khammonds530-max/p09_boons_prado_2019:chart/robustness`. “Change in annualized basis-momentum return relative to the matching all-commodity baseline.”
+- [Trading cost sensitivity](cb/charts/khammonds530-max--p09_boons_prado_2019.trading_costs.html): `khammonds530-max/p09_boons_prado_2019:chart/trading_costs`. “Annualized net returns at different one-way trading costs, including contract roll turnover.”
+- [Basis-Momentum: Interactive Strategy Performance](cb/charts/khammonds530-max--p09_boons_prado_2019.update_interactive.html): `khammonds530-max/p09_boons_prado_2019:chart/update_interactive`. “Cumulative nearby and spreading returns from 1986 through the latest available data.”
