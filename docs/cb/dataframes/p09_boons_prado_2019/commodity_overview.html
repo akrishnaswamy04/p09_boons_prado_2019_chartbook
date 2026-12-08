@@ -1,0 +1,1039 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Dataframe: p09_boons_prado_2019:commodity_overview - Commodity data coverage summary &#8212; Basis-Momentum</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=1e83680c" />
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="../../../_static/documentation_options.js?v=b9472d72"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'cb/dataframes/p09_boons_prado_2019/commodity_overview';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="../../../_static/chartbook-freshness.js?v=8268199e"></script>
+    <link rel="icon" href="../../../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link rel="next" title="Dataframe: p09_boons_prado_2019:databento_matched_returns - Matched first-nearby returns by data provider" href="databento_matched_returns.html" />
+    <link rel="prev" title="Chart List" href="../../charts.html" /> 
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+     
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../_static/logo.png" class="logo__image only-light" alt="Basis-Momentum - Home"/>
+    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="Basis-Momentum - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../../../index.html">
+                    Basis-Momentum
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Project Notes</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../project_overview.html">Project overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../data_pull_methodology.html">Data — WRDS Datastream and Databento commodity futures</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../table1_figure1_methodology.html">Table 1 and Figure 1 — Portfolio sorts and extended performance</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../table2_table9_methodology.html">Tables 2 and 9 — Pooled regressions and factor spanning tests</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../table4_table5_methodology.html">Tables 4 and 5 — Curve maturity and spot/roll decomposition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../extension_methodology.html">Basis-Momentum Monitor: the extension</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Notebooks 📖</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../notebooks/p09_boons_prado_2019/table4_table5_tour.html">Tables 4 and 5: maturity and spot/roll analysis</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Pipeline Charts 📈</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../charts.html">Chart List</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Pipeline Dataframes 📊</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:commodity_overview</span></code> - Commodity data coverage summary</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="databento_matched_returns.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:databento_matched_returns</span></code> - Matched first-nearby returns by data provider</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="databento_validation.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:databento_validation</span></code> - Datastream–Databento reconciliation</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="extension_case_study_contributions.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:extension_case_study_contributions</span></code> - Basis-Momentum Monitor: who caused the worst drawdown</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="extension_costs_net_returns.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:extension_costs_net_returns</span></code> - Basis-Momentum Monitor: returns after trading costs</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="extension_monitor_long_short.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:extension_monitor_long_short</span></code> - Monthly basis-momentum monitor returns</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="extension_monitor_rolling.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:extension_monitor_rolling</span></code> - Rolling monitor statistics</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="extension_monitor_tracking.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:extension_monitor_tracking</span></code> - Basis-Momentum Monitor: positions and tracking</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="extension_robustness_exclusions.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:extension_robustness_exclusions</span></code> - Basis-Momentum Monitor: robustness to dropping commodities</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="futures_coverage_data.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:futures_coverage_data</span></code> - Monthly commodity signal coverage</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table1_monthly_returns.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:table1_monthly_returns</span></code> - Monthly Commodity Portfolio Returns</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table1_statistics.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:table1_statistics</span></code> - Table 1 portfolio statistics</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table2_pooled_regressions.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:table2_pooled_regressions</span></code> - Table 2 pooled regression statistics</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table4_statistics.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:table4_statistics</span></code> - Table 4 maturity statistics</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table5_statistics.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:table5_statistics</span></code> - Table 5 spot and roll statistics</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table9_factor_returns.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:table9_factor_returns</span></code> - Monthly commodity factor returns</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="table9_spanning_statistics.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:table9_spanning_statistics</span></code> - Table 9 spanning regressions</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="update_statistics.html">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:update_statistics</span></code> - Extended sample portfolio statistics</a></li>
+
+</ul>
+
+    </div>
+</nav></div>
+        <div class="sidebar-primary-item">
+<div class="ablog-sidebar-item ablog__tagcloud">
+  <link
+    rel="stylesheet"
+    href="../../../_static/ablog/tagcloud.css"
+    type="text/css"
+  />
+  <h3><a href="../../charts/index/tag.html">Tags</a></h3>
+  <ul class="ablog-cloud">
+     
+    <li class="ablog-cloud ablog-cloud-5">
+      <a href="../../charts/index/tag/databento-glbxmdp3.html">Databento GLBX.MDP3</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/extension-portfolio-construction-wrds-datastream-and-databento.html">Extension portfolio construction; WRDS Datastream and Databento</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/shared-futures-signals-dataset-wrds-datastream-and-databento.html">Shared futures signals dataset; WRDS Datastream and Databento</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-5">
+      <a href="../../charts/index/tag/wrds-datastream-tr_ds_fut.html">WRDS Datastream tr_ds_fut</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/wrds-datastream-tr_ds_fut-databento-glbxmdp3-shared-return-construction.html">WRDS Datastream tr_ds_fut; Databento GLBX.MDP3; shared return construction</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/wrds-datastream-tr_ds_fut-table-1-memberships-and-next-month-nearby-returns.html">WRDS Datastream tr_ds_fut; Table 1 memberships and next-month nearby returns</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/wrds-datastream-tr_ds_fut-table-1-memberships-and-the-shared-panels-contract-codes.html">WRDS Datastream tr_ds_fut; Table 1 memberships and the shared panel's contract codes</a>
+    </li>
+      
+    <li class="ablog-cloud ablog-cloud-1">
+      <a href="../../charts/index/tag/wrds-datastream-tr_ds_fut-table-1-sorts-open-interest-from-the-clean-per-commodity-files.html">WRDS Datastream tr_ds_fut; Table 1 sorts; open interest from the clean per-commodity files</a>
+    </li>
+     
+  </ul>
+</div>
+</div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../../../_sources/cb/dataframes/p09_boons_prado_2019/commodity_overview.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Dataframe: p09_boons_prado_2019:commodity_overview - Commodity data coverage summary</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:commodity_overview</span></code> - Commodity data coverage summary</a></li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#data-wrds-datastream-and-databento-commodity-futures">Data — WRDS Datastream and Databento commodity futures</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#run">Run</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-window-is-a-commit-not-a-setting">The window is a commit, not a setting</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-is-pulled">What is pulled</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-series-map">The series map</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cleaning-rules">Cleaning rules</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validation-in-src-test-datastream-futures-py">Validation (in <code class="docutils literal notranslate"><span class="pre">src/test_datastream_futures.py</span></code>)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#databento-cme-group-from-june-2010">Databento (CME Group, from June 2010)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validation-against-databento-src-validate-databento-py">Validation against Databento (<code class="docutils literal notranslate"><span class="pre">src/validate_databento.py</span></code>)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#differences-from-the-papers-data">Differences from the paper’s data</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-glimpse">DataFrame Glimpse</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#provenance">Provenance</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-manifest">Dataframe Manifest</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pipeline-manifest">Pipeline Manifest</a></li>
+</ul>
+</li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                   <section class="tex2jax_ignore mathjax_ignore" id="dataframe-p09-boons-prado-2019-commodity-overview-commodity-data-coverage-summary">
+<h1>Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:commodity_overview</span></code> - Commodity data coverage summary<a class="headerlink" href="#dataframe-p09-boons-prado-2019-commodity-overview-commodity-data-coverage-summary" title="Link to this heading">#</a></h1>
+<p class="cb-freshness">Data updated <time class="cb-relative-time" datetime="2026-12-08T09:02:33+00:00" title="2026-12-08 09:02 UTC">2026-12-08</time></p></section>
+<section class="tex2jax_ignore mathjax_ignore" id="data-wrds-datastream-and-databento-commodity-futures">
+<h1>Data — WRDS Datastream and Databento commodity futures<a class="headerlink" href="#data-wrds-datastream-and-databento-commodity-futures" title="Link to this heading">#</a></h1>
+<p>Every exhibit is built from WRDS Datastream futures (<code class="docutils literal notranslate"><span class="pre">tr_ds_fut</span></code>), extended
+for the CME commodities with Databento (<code class="docutils literal notranslate"><span class="pre">GLBX.MDP3</span></code>) after Datastream ends.
+This page says what is pulled, how it is cleaned and combined, what the
+validation found, and where the data differ from the paper’s.</p>
+<section id="run">
+<h2>Run<a class="headerlink" href="#run" title="Link to this heading">#</a></h2>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>cp<span class="w"> </span>.env.example<span class="w"> </span>.env<span class="w">          </span><span class="c1"># set WRDS_USERNAME; the password lives in ~/.pgpass</span>
+doit<span class="w"> </span>futures_pull<span class="w"> </span>futures_clean<span class="w"> </span>futures_dataset<span class="w"> </span>futures_overview
+python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>-q<span class="w"> </span>src/test_datastream_futures.py<span class="w"> </span>src/test_futures_dataset.py
+</pre></div>
+</div>
+<p>Every exhibit task (<code class="docutils literal notranslate"><span class="pre">doit</span> <span class="pre">table1</span></code>, … <code class="docutils literal notranslate"><span class="pre">doit</span> <span class="pre">table9</span></code>) runs the pull and cleaning first when needed.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Task</p></th>
+<th class="head"><p>Writes</p></th>
+<th class="head"><p>Used by</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">futures_pull</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">_data/futures/raw/</span></code>, <code class="docutils literal notranslate"><span class="pre">source_manifest.json</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">futures_clean</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">futures_clean</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">_data/futures/clean/</span></code>, <code class="docutils literal notranslate"><span class="pre">coverage.csv</span></code></p></td>
+<td><p>everything below</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">futures_dataset</span></code></p></td>
+<td><p>the shared panel, returns and signals, all months through <code class="docutils literal notranslate"><span class="pre">END_DATE</span></code> (<code class="docutils literal notranslate"><span class="pre">_data/futures/futures_*.parquet</span></code>)</p></td>
+<td><p>dashboard, <code class="docutils literal notranslate"><span class="pre">futures_overview</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">futures_overview</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">_output/commodity_overview.csv</span></code> (paper sample), <code class="docutils literal notranslate"><span class="pre">_output/futures_data_coverage.png</span></code></p></td>
+<td><p>report</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">part4</span></code>, <code class="docutils literal notranslate"><span class="pre">regressions</span></code></p></td>
+<td><p>Tables 4/5 and 2/9 (paper sample)</p></td>
+<td><p>report</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">futures_dataset</span></code> and the regressions build the panel and returns with the same
+function (<code class="docutils literal notranslate"><span class="pre">panel_and_returns</span></code> in <code class="docutils literal notranslate"><span class="pre">src/build_futures_dataset.py</span></code>), and a test
+checks that their signals are identical.</p>
+</section>
+<section id="the-window-is-a-commit-not-a-setting">
+<h2>The window is a commit, not a setting<a class="headerlink" href="#the-window-is-a-commit-not-a-setting" title="Link to this heading">#</a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">START_DATE</span></code>, <code class="docutils literal notranslate"><span class="pre">PAPER_END_DATE</span></code> and <code class="docutils literal notranslate"><span class="pre">END_DATE</span></code> are constants in
+<code class="docutils literal notranslate"><span class="pre">src/settings.py</span></code>; <code class="docutils literal notranslate"><span class="pre">config(&quot;END_DATE&quot;)</span></code> raises, so no <code class="docutils literal notranslate"><span class="pre">.env</span></code> can change them.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Constant</p></th>
+<th class="head"><p>Value</p></th>
+<th class="head"><p>Use</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">START_DATE</span></code></p></td>
+<td><p>1959-07-01</p></td>
+<td><p>the paper’s start; Datastream begins in 1973, so the pull takes what exists</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">PAPER_END_DATE</span></code></p></td>
+<td><p>2014-02-28</p></td>
+<td><p>end of the replication sample (<code class="docutils literal notranslate"><span class="pre">SAMPLE_END</span></code>)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">END_DATE</span></code></p></td>
+<td><p>2026-03-31</p></td>
+<td><p>data cutoff of this edition, for the update</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">END_DATE</span></code> is the last month-end with prices for all 21 commodities: in the
+current WRDS vintage the CME Group contracts end on 2026-04-03.</p>
+<p><strong>If <code class="docutils literal notranslate"><span class="pre">END_DATE</span></code> changes, what reruns?</strong> <code class="docutils literal notranslate"><span class="pre">futures_pull</span></code> has <code class="docutils literal notranslate"><span class="pre">src/settings.py</span></code> in
+its <code class="docutils literal notranslate"><span class="pre">file_dep</span></code>, so <code class="docutils literal notranslate"><span class="pre">doit</span></code> reruns it; the pull’s manifest records the window
+each file was pulled with, so every series is downloaded again; the new raw
+files change the targets that <code class="docutils literal notranslate"><span class="pre">futures_clean</span></code> depends on, and the clean files
+change the inputs of <code class="docutils literal notranslate"><span class="pre">part4</span></code> and <code class="docutils literal notranslate"><span class="pre">regressions</span></code>. A second <code class="docutils literal notranslate"><span class="pre">doit</span></code> does nothing.</p>
+</section>
+<section id="what-is-pulled">
+<h2>What is pulled<a class="headerlink" href="#what-is-pulled" title="Link to this heading">#</a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">src/pull_datastream_futures.py</span></code> downloads, for each series in
+<code class="docutils literal notranslate"><span class="pre">data_manual/datastream_series.csv</span></code>, the last settlement of every contract in
+every month (plus volume and open interest). That is all the month-end panel
+and the same-contract returns of Equation (1) need. Files are saved as pulled
+to <code class="docutils literal notranslate"><span class="pre">_data/futures/raw/{series_id}.parquet</span></code>; <code class="docutils literal notranslate"><span class="pre">_data/futures/source_manifest.json</span></code>
+records each file’s query, window, dates and SHA-256. A series is downloaded
+again only when its map row, the window, the query or the saved format
+changes, or when the file on disk no longer matches its hash.</p>
+</section>
+<section id="the-series-map">
+<h2>The series map<a class="headerlink" href="#the-series-map" title="Link to this heading">#</a></h2>
+<p>Datastream retired the CBOT and CME pit series when the pits closed: their
+prices stop on 2015-07-02 even where contracts are listed later. The previous
+pull used those pit series, so it could not reach the present. Datastream’s
+<strong>composite</strong> series (pit and electronic) cover the whole history instead and
+are used here. Three contracts were delisted and replaced, and are spliced as
+the paper splices HU/RB:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Commodity</p></th>
+<th class="head"><p>Series used</p></th>
+<th class="head"><p>Splice (by delivery month)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Rough rice</p></td>
+<td><p>RR, then the ZR composite</p></td>
+<td><p>RR through Nov 2001, ZR from Dec 2001</p></td>
+</tr>
+<tr class="row-odd"><td><p>Gasoline</p></td>
+<td><p>HU, then RBOB (RB)</p></td>
+<td><p>HU through Dec 2006, RB from Jan 2007</p></td>
+</tr>
+<tr class="row-even"><td><p>Lumber</p></td>
+<td><p>LBS, then the new CME contract (LBR)</p></td>
+<td><p>LBS through May 2023, LBR from Jun 2023</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The splice is by contract, not by date: a month’s panel can hold an old and a
+new contract, but every return is computed on one contract of one series, so no
+return crosses the splice. Eight legacy pit series are also pulled
+(<code class="docutils literal notranslate"><span class="pre">role</span> <span class="pre">=</span> <span class="pre">check</span></code>), only to reconcile against.</p>
+</section>
+<section id="cleaning-rules">
+<h2>Cleaning rules<a class="headerlink" href="#cleaning-rules" title="Link to this heading">#</a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">src/clean_datastream_futures.py</span></code> applies seven rules, each counted in
+<code class="docutils literal notranslate"><span class="pre">_data/futures/coverage.csv</span></code>:</p>
+<ol class="arabic simple">
+<li><p>A settlement of exactly zero is a placeholder, not a price (8 soybean rows).
+Negative prices are real and kept.</p></li>
+<li><p>An empty last trading day (old wheat and lean hog contracts) is set to the
+contract’s last settlement date.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">contrdate</span></code> (<code class="docutils literal notranslate"><span class="pre">MMYY</span></code>) gets the century nearest its last trading day.</p></li>
+<li><p>A contract whose last trading day is more than two years from its delivery
+carries a placeholder date and is dropped (3 soybean meal, 3 soybean oil).
+Kept, it would rank as a near contract in 2025-26.</p></li>
+<li><p>A settlement 100 times too small or large relative to the commodity’s
+13-month price level is a cents/dollars slip and is rescaled (15 rice, 4
+silver); another quote more than five times off is dropped (7 rice, 1 each
+oats, soybean meal, crude oil).</p></li>
+<li><p>Where a delivery month has two codes (soybean meal), the one with more
+observations is kept.</p></li>
+<li><p>The splice above.</p></li>
+</ol>
+</section>
+<section id="validation-in-src-test-datastream-futures-py">
+<h2>Validation (in <code class="docutils literal notranslate"><span class="pre">src/test_datastream_futures.py</span></code>)<a class="headerlink" href="#validation-in-src-test-datastream-futures-py" title="Link to this heading">#</a></h2>
+<p>Each tolerance was fixed before the test was first run on the data.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Check</p></th>
+<th class="head"><p>Tolerance</p></th>
+<th class="head"><p>Result</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Composite vs legacy pit (8 commodities) and rice ZR vs RR: same contract, same month-end</p></td>
+<td><p>≥1,000 matches, ≥99% within 1%</p></td>
+<td><p>passes (all 9 pairs)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Months observed per commodity, first month to <code class="docutils literal notranslate"><span class="pre">END_DATE</span></code></p></td>
+<td><p>zero missing</p></td>
+<td><p>passes (all 21)</p></td>
+</tr>
+<tr class="row-even"><td><p>No month-to-month price move of 5× within a contract</p></td>
+<td><p>zero</p></td>
+<td><p>passes (after rule 5)</p></td>
+</tr>
+<tr class="row-odd"><td><p>Panel rank order equals delivery order</p></td>
+<td><p>zero violations</p></td>
+<td><p>passes</p></td>
+</tr>
+<tr class="row-even"><td><p>Two eligible contracts / R1 and R2 returns available</p></td>
+<td><p>≥99% / ≥98% of months</p></td>
+<td><p>passes</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Findings.</strong> The rice composite quotes some 2002-06 contracts in dollars
+rather than cents (rule 5 exists because of it). Legacy pit soybean oil, which
+the previous pull used, disagrees with the composite by about 0.36 cents in
+1978 and 1986-1991; the legacy series is the faulty one, since over 1986-1991
+its spreading return is three times as volatile as the composite’s (1.21 vs
+0.37 points a month) and negatively autocorrelated, while the two sources agree
+exactly for soybeans and soybean meal. The legacy soybean oil series is
+therefore no longer pulled or reconciled against; it would fail the check
+above. Datastream also gives the March 2007 NYMEX gasoline and heating oil
+contracts February’s last trading day; the panel’s <code class="docutils literal notranslate"><span class="pre">futcode</span></code> tie-break still
+orders them correctly.</p>
+</section>
+<section id="databento-cme-group-from-june-2010">
+<h2>Databento (CME Group, from June 2010)<a class="headerlink" href="#databento-cme-group-from-june-2010" title="Link to this heading">#</a></h2>
+<p>Databento’s CME Globex feed covers 17 of the 21 commodities (not the ICE softs)
+from 2010-06-06. Like the WRDS pull, the Databento pull keeps one settlement per
+contract per month-end; Databento cannot filter that on its side, so each
+request is a 36-hour window from the start of the month’s last weekday:</p>
+<ul class="simple">
+<li><p><strong>Contracts:</strong> <code class="docutils literal notranslate"><span class="pre">symbology.resolve</span></code> on each root’s parent symbol (<code class="docutils literal notranslate"><span class="pre">ZC.FUT</span></code>,
+free) lists every child symbol; calendar spreads, strips and user-defined
+spreads are dropped and the outright contracts are requested by instrument id
+(raw symbols such as <code class="docutils literal notranslate"><span class="pre">ZCN0</span></code> repeat every decade).</p></li>
+<li><p><strong>Settlements:</strong> <code class="docutils literal notranslate"><span class="pre">statistics</span></code> schema, <code class="docutils literal notranslate"><span class="pre">stat_type</span></code> 3 (settlement) and 9 (open
+interest); the final settlement is preferred to the preliminary one. The
+window holds the final settlement of the last weekday and of the day before
+(a fallback when the last weekday is a holiday).</p></li>
+<li><p><strong>Definitions:</strong> <code class="docutils literal notranslate"><span class="pre">definition</span></code> schema, once per contract, for its expiration
+(last trading day) and maturity (delivery month).</p></li>
+<li><p><strong>Cost and caching:</strong> every request is priced with <code class="docutils literal notranslate"><span class="pre">metadata.get_cost</span></code> first
+and the pull stops if any costs more than $0 (the course subscription makes
+them free). Month-ends already pulled are listed in
+<code class="docutils literal notranslate"><span class="pre">_data/futures/databento/manifest.json</span></code> and never requested again; with
+nothing new the task makes no API call. About 0.3–0.5 GB is downloaded once;
+the stored month-end data are a few MB.</p></li>
+</ul>
+<p><code class="docutils literal notranslate"><span class="pre">clean_databento_futures.py</span></code> writes the same contract-month schema as the
+Datastream cleaning (delivery windows from the series map, so lumber is LBS
+then LBR; zero settlements dropped; instrument ids offset so they cannot clash
+with Datastream codes).</p>
+<p><strong>Combining.</strong> <code class="docutils literal notranslate"><span class="pre">combine_futures_sources.py</span></code> keeps Datastream through each
+commodity’s last complete month and appends Databento’s later months. A
+Databento contract that Datastream also lists takes its Datastream code, so a
+position held across the switch is still one contract. With the current WRDS
+snapshot the switch is after March 2026 for the CME commodities; the ICE softs
+are Datastream throughout. <code class="docutils literal notranslate"><span class="pre">sources.csv</span></code> records each commodity’s switch month.</p>
+</section>
+<section id="validation-against-databento-src-validate-databento-py">
+<h2>Validation against Databento (<code class="docutils literal notranslate"><span class="pre">src/validate_databento.py</span></code>)<a class="headerlink" href="#validation-against-databento-src-validate-databento-py" title="Link to this heading">#</a></h2>
+<p>The course’s validation for this project is to reconcile Datastream with
+Databento where both exist (June 2010 to Datastream’s end). Both report the
+exchange’s settlements, so they should agree almost exactly. Tolerances were
+fixed before the comparison was first run (2026-12-05) and are asserted in
+<code class="docutils literal notranslate"><span class="pre">src/test_databento.py</span></code>:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Check, per commodity</p></th>
+<th class="head"><p>Tolerance</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Month-end settlements of the same contract on the same date</p></td>
+<td><p>≥99% within 0.05%</p></td>
+</tr>
+<tr class="row-odd"><td><p>First-nearby monthly returns, each source through the same panel code</p></td>
+<td><p>≥95% within 0.10 percentage points; correlation ≥0.99</p></td>
+</tr>
+<tr class="row-even"><td><p>Same first-nearby contract selected</p></td>
+<td><p>≥95% of months</p></td>
+</tr>
+<tr class="row-odd"><td><p>Matched months</p></td>
+<td><p>≥60</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Outputs: <code class="docutils literal notranslate"><span class="pre">_output/validation/databento_validation.csv</span></code> (one row per commodity),
+<code class="docutils literal notranslate"><span class="pre">databento_exceptions.csv</span></code> (every comparison outside tolerance),
+<code class="docutils literal notranslate"><span class="pre">databento_validation.png</span></code> and the generated <code class="docutils literal notranslate"><span class="pre">results.md</span></code>.</p>
+<p><strong>Findings.</strong> All 17 commodities pass every tolerance. Month-end settlements of
+the same contract on the same date are identical in the two sources for almost
+every observation, and the first-nearby returns built by the same panel code
+coincide month by month (correlation 1.00; the 45-degree scatter in
+<code class="docutils literal notranslate"><span class="pre">databento_validation.png</span></code>). Both sources report the exchange’s settlement, so
+this confirms that Datastream’s composite series, the cleaning rules and the
+contract selection reproduce exchange data. The few exceptions, all listed in
+<code class="docutils literal notranslate"><span class="pre">databento_exceptions.csv</span></code>, are of two kinds. Price differences on the same
+contract: Datastream’s 31 August 2011 gold and silver settlements differ from
+the exchange’s by 0.15% and 0.75% (Datastream’s 1830.2999 is not on the
+exchange’s price grid), and two copper contracts two years from delivery differ
+by 1–2% in 2011. A different first-nearby contract: in soybean oil (May–June
+2019) and gold (April 2023) Datastream lacks a contract that Databento has, so
+the panel selects a later one. None of these moves a commodity outside
+tolerance.</p>
+<p>The first run flagged rough rice: every Databento price was exactly 1/100 of
+Datastream’s, because Databento quotes rice in dollars per hundredweight and
+Datastream in cents. Its returns matched exactly. The combining step therefore
+converts Databento to Datastream’s units with a power-of-ten factor inferred
+from the overlap (and refuses any ratio that is not a power of ten); without it,
+the switch to Databento would have produced a spurious 99% fall in rice. The
+tolerances were not changed: the price check is applied in common units, and
+<code class="docutils literal notranslate"><span class="pre">unit_factor</span></code> is reported per commodity.</p>
+<p>Two Databento quirks are handled in the pull and cleaning and are covered by
+tests: CME reuses a few instrument ids for a different contract years later
+(12 of about 2,800 ids), and re-issues the id of a few contracts during their
+life. Settlements are therefore matched to contracts by id and expiry, and a
+contract is identified by its delivery month. About 30 settlements dated just
+after a contract’s expiry (mostly feeder cattle’s cash settlement) are not
+tradable month-end prices and are left out.</p>
+</section>
+<section id="differences-from-the-papers-data">
+<h2>Differences from the paper’s data<a class="headerlink" href="#differences-from-the-papers-data" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Source: Datastream, not the CRB.</p></li>
+<li><p>Start: 1973-74 for most commodities (1977-79 for gold, coffee, cotton, the
+meats and heating oil; crude 1983, gasoline 1984, rice 1986, copper 1988),
+not 1959.</p></li>
+<li><p>The replication exhibits evaluate 1986-01 to <code class="docutils literal notranslate"><span class="pre">PAPER_END_DATE</span></code>, as before.</p></li>
+</ul>
+</section>
+<section id="dataframe-glimpse">
+<h2>DataFrame Glimpse<a class="headerlink" href="#dataframe-glimpse" title="Link to this heading">#</a></h2>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Rows: 21
+Columns: 6
+$ Commodity                 &lt;str&gt; 'Cocoa', 'Coffee', 'Copper', 'Corn', 'Cotton'
+$ Exchange                  &lt;str&gt; 'NYBOT/ICE', 'NYBOT/ICE', 'COMEX', 'CBOT', 'NYBOT/ICE'
+$ Sample Start              &lt;str&gt; '1973-08', '1977-11', '1988-07', '1973-01', '1977-10'
+$ Months                    &lt;i64&gt; 487, 436, 308, 494, 437
+$ Mean Nearby Return (%)    &lt;f64&gt; 0.286906818785412, 0.2254127802233724, 0.9401142422793385, -0.06228345554125157, 0.0979409422483147
+$ Mean Spreading Return (%) &lt;f64&gt; -0.021851251579838825, 0.05661876190310647, -0.00754357494357086, -0.14945939305550146, -0.15723140104082758
+</pre></div>
+</div>
+</section>
+<section id="provenance">
+<h2>Provenance<a class="headerlink" href="#provenance" title="Link to this heading">#</a></h2>
+<p>What this is, where it is, what made it and from what, as <code class="docutils literal notranslate"><span class="pre">index.json</span></code> records it.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>What</p></td>
+<td><p>Dataframe <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:commodity_overview</span></code>, of pipeline <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p>Where</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">_output/commodity_overview.csv</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>Content</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">sha256:26059e10cad012bce4cb5308f1fa90e8963a8d5037d1c05636fa86c8823cd4e8</span></code> · 1,509 bytes · 21 rows · 6 columns</p></td>
+</tr>
+<tr class="row-odd"><td><p>Built by</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">doit</span></code> in <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p>Series</p></td>
+<td><p>3 columns documented</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="dataframe-manifest">
+<h2>Dataframe Manifest<a class="headerlink" href="#dataframe-manifest" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Dataframe Name</p></th>
+<th class="head"><p>Commodity data coverage summary</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Dataframe ID</p></td>
+<td><p><a class="reference internal" href="#"><span class="std std-doc">commodity_overview</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Sources</p></td>
+<td><p>Shared futures dataset; WRDS Datastream and Databento</p></td>
+</tr>
+<tr class="row-even"><td><p>Providers</p></td>
+<td><p>WRDS / LSEG Datastream, Databento</p></td>
+</tr>
+<tr class="row-odd"><td><p>Dataframe Path</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">_output/commodity_overview.csv</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Linked Charts:</strong></p>
+<ul class="simple">
+<li><p>None</p></li>
+</ul>
+</section>
+<section id="pipeline-manifest">
+<h2>Pipeline Manifest<a class="headerlink" href="#pipeline-manifest" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Pipeline Name</p></th>
+<th class="head"><p>Basis-Momentum</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Pipeline ID</p></td>
+<td><p><a class="reference internal" href="../../../index.html"><span class="std std-doc">p09_boons_prado_2019</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Maintainer</p></td>
+<td><p>Basis-Momentum Team</p></td>
+</tr>
+<tr class="row-even"><td><p>Contributors</p></td>
+<td><p>Basis-Momentum Team</p></td>
+</tr>
+<tr class="row-odd"><td><p>Repository</p></td>
+<td><p><a class="github reference external" href="https://github.com/khammonds530-max/p09_boons_prado_2019">khammonds530-max/p09_boons_prado_2019</a></p></td>
+</tr>
+<tr class="row-even"><td><p>Pipeline Web Page</p></td>
+<td><p><a href="file:///Users/kayla/Data_Pipelines/p09_boons_prado_2019/docs/index.html">Pipeline Web Page</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>OS Compatibility</p></td>
+<td><p>Windows, Linux, macOS</p></td>
+</tr>
+<tr class="row-even"><td><p>Linked Dataframes</p></td>
+<td><p><a class="reference internal" href="#"><span class="std std-doc">p09_boons_prado_2019:commodity_overview</span></a><br>  <a class="reference internal" href="databento_matched_returns.html"><span class="std std-doc">p09_boons_prado_2019:databento_matched_returns</span></a><br>  <a class="reference internal" href="databento_validation.html"><span class="std std-doc">p09_boons_prado_2019:databento_validation</span></a><br>  <a class="reference internal" href="extension_case_study_contributions.html"><span class="std std-doc">p09_boons_prado_2019:extension_case_study_contributions</span></a><br>  <a class="reference internal" href="extension_costs_net_returns.html"><span class="std std-doc">p09_boons_prado_2019:extension_costs_net_returns</span></a><br>  <a class="reference internal" href="extension_monitor_long_short.html"><span class="std std-doc">p09_boons_prado_2019:extension_monitor_long_short</span></a><br>  <a class="reference internal" href="extension_monitor_rolling.html"><span class="std std-doc">p09_boons_prado_2019:extension_monitor_rolling</span></a><br>  <a class="reference internal" href="extension_monitor_tracking.html"><span class="std std-doc">p09_boons_prado_2019:extension_monitor_tracking</span></a><br>  <a class="reference internal" href="extension_robustness_exclusions.html"><span class="std std-doc">p09_boons_prado_2019:extension_robustness_exclusions</span></a><br>  <a class="reference internal" href="futures_coverage_data.html"><span class="std std-doc">p09_boons_prado_2019:futures_coverage_data</span></a><br>  <a class="reference internal" href="table1_monthly_returns.html"><span class="std std-doc">p09_boons_prado_2019:table1_monthly_returns</span></a><br>  <a class="reference internal" href="table1_statistics.html"><span class="std std-doc">p09_boons_prado_2019:table1_statistics</span></a><br>  <a class="reference internal" href="table2_pooled_regressions.html"><span class="std std-doc">p09_boons_prado_2019:table2_pooled_regressions</span></a><br>  <a class="reference internal" href="table4_statistics.html"><span class="std std-doc">p09_boons_prado_2019:table4_statistics</span></a><br>  <a class="reference internal" href="table5_statistics.html"><span class="std std-doc">p09_boons_prado_2019:table5_statistics</span></a><br>  <a class="reference internal" href="table9_factor_returns.html"><span class="std std-doc">p09_boons_prado_2019:table9_factor_returns</span></a><br>  <a class="reference internal" href="table9_spanning_statistics.html"><span class="std std-doc">p09_boons_prado_2019:table9_spanning_statistics</span></a><br>  <a class="reference internal" href="update_statistics.html"><span class="std std-doc">p09_boons_prado_2019:update_statistics</span></a><br></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Build Commands:</strong></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">doit</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+<div class="section ablog__blog_comments">
+   
+</div>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../../charts.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Chart List</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="databento_matched_returns.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:databento_matched_returns</span></code> - Matched first-nearby returns by data provider</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Dataframe: <code class="docutils literal notranslate"><span class="pre">p09_boons_prado_2019:commodity_overview</span></code> - Commodity data coverage summary</a></li>
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#data-wrds-datastream-and-databento-commodity-futures">Data — WRDS Datastream and Databento commodity futures</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#run">Run</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-window-is-a-commit-not-a-setting">The window is a commit, not a setting</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-is-pulled">What is pulled</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-series-map">The series map</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cleaning-rules">Cleaning rules</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validation-in-src-test-datastream-futures-py">Validation (in <code class="docutils literal notranslate"><span class="pre">src/test_datastream_futures.py</span></code>)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#databento-cme-group-from-june-2010">Databento (CME Group, from June 2010)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validation-against-databento-src-validate-databento-py">Validation against Databento (<code class="docutils literal notranslate"><span class="pre">src/validate_databento.py</span></code>)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#differences-from-the-papers-data">Differences from the paper’s data</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-glimpse">DataFrame Glimpse</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#provenance">Provenance</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dataframe-manifest">Dataframe Manifest</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pipeline-manifest">Pipeline Manifest</a></li>
+</ul>
+</li>
+</ul>
+
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Basis-Momentum Team
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026, Basis-Momentum Team.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+---
+date: "2026-12-08 03:06:08"
+tags: "WRDS Datastream tr_ds_fut; Table 1 memberships and next-month nearby returns"
+---
+
+# Chart: Worst drawdown: commodity-level contributions
+Signed additive contributions from commodities held long or short during the worst nearby drawdown since the original sample.
+
+
+```{raw} html
+<p class="cb-freshness">Chart updated <time class="cb-relative-time" datetime="2026-12-08T09:06:08+00:00" title="2026-12-08 09:06 UTC">2026-12-08</time> · Data updated <time class="cb-relative-time" datetime="2026-12-08T09:05:49+00:00" title="2026-12-08 09:05 UTC">2026-12-08</time></p>
+```
+
+
+## Chart
+```{raw} html
+<iframe src="../../_static/p09_boons_prado_2019/drawdown_attribution.html" height="500px" width="100%"></iframe>
+
+<p style="text-align: center;">Sources: WRDS Datastream tr_ds_fut; Table 1 memberships and next-month nearby returns</p>
+```
+[Full Screen Chart](../download_chart/p09_boons_prado_2019/drawdown_attribution.html)
+
+
+
+
+Contributions are summed monthly return contributions, not compounded wealth attribution. Hover to see months held.
+
+
+
+## Provenance
+
+
+
+What this is, where it is, what made it and from what, as `index.json` records it.
+
+| | |
+|--------------------------------|--------------------------------------------------------------------------------------|
+| What                           | Chart `p09_boons_prado_2019:chart/drawdown_attribution`, of pipeline `p09_boons_prado_2019`     |
+| Where                          | `_output/chartbook/drawdown_attribution.html`                                                                 |
+| Content                        | `sha256:aa3f7da2d4eefe2eafad55f321c962ed7c72f22c28781f32945072dc3c934c63` · 4,569,993 bytes                                                               |
+| Built by                       | `doit` in `p09_boons_prado_2019`                                 |
+
+
+**Made from:**
+
+- `p09_boons_prado_2019:extension_case_study_contributions`: now at `sha256:1ab9d5c98af8…`
+
+
+
+
+
+## Chart Specs
+
+| Chart Name             | Worst drawdown: commodity-level contributions                                                   |
+|------------------------|------------------------------------------------------------|
+| Chart ID               | drawdown_attribution                                               |
+| Units                  | Summed return contributions (percentage points)                                                  |
+| HTML Chart             | [HTML](../download_chart/p09_boons_prado_2019/drawdown_attribution.html)    |
+
+
+## Dataframe Manifest
+
+| Dataframe Name                 | Basis-Momentum Monitor: who caused the worst drawdown                                                          |
+|--------------------------------|--------------------------------------------------------------------------------------|
+| Dataframe ID                   | [extension_case_study_contributions](../dataframes/p09_boons_prado_2019/extension_case_study_contributions.md)                                       |
+| Sources                        | WRDS Datastream tr_ds_fut; Table 1 memberships and next-month nearby returns                                          |
+| Providers                      | WRDS / LSEG Datastream                                        |
+| Dataframe Path                 | `_output/extension/case_study_contributions.csv`                                                        |
+
+
+**Linked Charts:**
+
+
+- [p09_boons_prado_2019:chart/drawdown_attribution](../charts/p09_boons_prado_2019.drawdown_attribution.md)
+
+
+
+## Pipeline Manifest
+
+| Pipeline Name                   | Basis-Momentum                       |
+|---------------------------------|--------------------------------------------------------|
+| Pipeline ID                     | [p09_boons_prado_2019](../../index.md)              |
+| Maintainer                      | Basis-Momentum Team               |
+| Contributors                    | Basis-Momentum Team |
+| Repository                     | https://github.com/khammonds530-max/p09_boons_prado_2019                  |
+| Pipeline Web Page               | <a href="file:///Users/kayla/Data_Pipelines/p09_boons_prado_2019/docs/index.html">Pipeline Web Page</a> |
+| OS Compatibility                | Windows, Linux, macOS |
+| Linked Dataframes               |  [p09_boons_prado_2019:commodity_overview](../dataframes/p09_boons_prado_2019/commodity_overview.md)<br>  [p09_boons_prado_2019:databento_matched_returns](../dataframes/p09_boons_prado_2019/databento_matched_returns.md)<br>  [p09_boons_prado_2019:databento_validation](../dataframes/p09_boons_prado_2019/databento_validation.md)<br>  [p09_boons_prado_2019:extension_case_study_contributions](../dataframes/p09_boons_prado_2019/extension_case_study_contributions.md)<br>  [p09_boons_prado_2019:extension_costs_net_returns](../dataframes/p09_boons_prado_2019/extension_costs_net_returns.md)<br>  [p09_boons_prado_2019:extension_monitor_long_short](../dataframes/p09_boons_prado_2019/extension_monitor_long_short.md)<br>  [p09_boons_prado_2019:extension_monitor_rolling](../dataframes/p09_boons_prado_2019/extension_monitor_rolling.md)<br>  [p09_boons_prado_2019:extension_monitor_tracking](../dataframes/p09_boons_prado_2019/extension_monitor_tracking.md)<br>  [p09_boons_prado_2019:extension_robustness_exclusions](../dataframes/p09_boons_prado_2019/extension_robustness_exclusions.md)<br>  [p09_boons_prado_2019:futures_coverage_data](../dataframes/p09_boons_prado_2019/futures_coverage_data.md)<br>  [p09_boons_prado_2019:table1_monthly_returns](../dataframes/p09_boons_prado_2019/table1_monthly_returns.md)<br>  [p09_boons_prado_2019:table1_statistics](../dataframes/p09_boons_prado_2019/table1_statistics.md)<br>  [p09_boons_prado_2019:table2_pooled_regressions](../dataframes/p09_boons_prado_2019/table2_pooled_regressions.md)<br>  [p09_boons_prado_2019:table4_statistics](../dataframes/p09_boons_prado_2019/table4_statistics.md)<br>  [p09_boons_prado_2019:table5_statistics](../dataframes/p09_boons_prado_2019/table5_statistics.md)<br>  [p09_boons_prado_2019:table9_factor_returns](../dataframes/p09_boons_prado_2019/table9_factor_returns.md)<br>  [p09_boons_prado_2019:table9_spanning_statistics](../dataframes/p09_boons_prado_2019/table9_spanning_statistics.md)<br>  [p09_boons_prado_2019:update_statistics](../dataframes/p09_boons_prado_2019/update_statistics.md)<br>  |
+
+
+**Build Commands:**
+```
+doit
+```
